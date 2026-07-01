@@ -19,8 +19,9 @@ Voyage : **HM26 Atlas d'Asie été 2026**, famille Lahutte (Hugo, Marion, Alexis
 
 ## Source de données — RÈGLE DE SÉCURITÉ (non négociable)
 
-- Trois onglets publiés en CSV et lus par le site : **`Parcours`**, **`Pays`** et **`Quiz`**.
+- Onglets publiés en CSV et lus par le site : **`Parcours`**, **`Pays`**, **`Quiz`**, **`Bestiaire`**, **`Lexique`**, **`Transports`**, **`Pratique`**.
 - **NE JAMAIS lire, publier ni afficher** les onglets **`Passeport`** (numéros de passeport en clair) ni **`Financier`** (budget). Aucune donnée personnelle sensible ne doit toucher le site, ni en build ni en runtime.
+- **Références de réservation** (numéros Trip.com/Booking) : sensibles aussi (résa accessible avec réf + nom). Elles restent dans l'onglet Vols privé, **jamais publiées**. L'onglet `Transports` du site n'en contient pas.
 - Les CSV publiés sont récupérés au chargement de la page, parsés, rendus.
 
 ## Modèle de données
@@ -46,13 +47,40 @@ Voyage : **HM26 Atlas d'Asie été 2026**, famille Lahutte (Hugo, Marion, Alexis
 
 - 4 questions par pays, dont une reliée au voyage de la famille. Le code affiche, sous chaque fiche Pays, le mini-quiz des questions dont `pays` correspond.
 
+### Onglet `Bestiaire` (une ligne par animal)
+
+`pays` · `animal` · `ou_voir` · `fait` · `photo_query`
+
+- ~3 animaux par pays, calés sur le focus nature du voyage. Affiché en bloc « Animaux à repérer » sur la fiche Pays. Photo via `photo_query` (fallback Pexels).
+
+### Onglet `Lexique` (une ligne par mot)
+
+`langue` · `pays` · `francais` · `mot_local` · `prononciation`
+
+- 20 mots essentiels par langue. `pays` peut lister plusieurs pays (ex. le russe sert pour `Kazakhstan, Kirghizistan`) → CC éclate sur la virgule pour mapper langue → pays. Affiché en bloc « Mots à connaître » sur la fiche Pays.
+
+### Onglet `Pratique` (une ligne par pays — le « Routard de poche »)
+
+`pays` · `visa` · `formalites` · `argent` · `budget_repere` · `prises` · `internet` · `apps` · `eau` · `pourboire` · `do_dont` · `urgences` · `decalage`
+
+- Bloc **« À l'arrivée »** affiché sur la fiche Pays (accordéon ou cartes par thème avec icônes : 💳 argent, 🔌 prises, 📶 internet, 🚕 apps, 💧 eau, 🙏 coutumes, 🆘 urgences, 🕐 décalage). Ton vivant, calibré famille.
+- Infos vérifiées au 01/07/2026 (visas, formalités digitales). Les règles bougent : re-vérifier sur diplomatie.gouv.fr avant chaque frontière.
+
+### Onglet `Transports` (une ligne par trajet)
+
+`ordre` · `date` · `type` (Avion / Bus / Bateau) · `de` · `depart_h` · `vers` · `arrivee_h` · `compagnie` · `vol` · `statut` (Réservé / À trouver)
+
+- Une ligne = un trajet entre deux escales. Pas de référence de réservation (cf. règle de sécurité). Alimente la page « Les trajets » ; on peut aussi rattacher le trajet correspondant à chaque escale du Parcours (par date).
+
 ## Pages (V1)
 
 1. **Accueil** — hero plein cadre (photo ou vidéo), titre du voyage, **carte animée du parcours**, **bloc Live** ("Jour X · on est à [escale] · prochaine étape [ville] dans N jours" + mini compte à rebours), et **compteurs animés** (pays visités, vols pris, nuits, km parcourus, plus haut sommet) — tout calculé depuis le Parcours.
 2. **Le Parcours** — timeline verticale des escales. Pour chaque escale : pays, ville, dates, **hôtel mis en avant** (nom, photo, adresse, lien), statut visuel (passé / en cours / à venir), photos + vidéo, et la **météo du lieu** (voir section Météo). C'est LA page que les grands-parents ouvrent.
-3. **Les Pays** — une fiche par pays : grande photo, capitale, monnaie, langue, population, histoire, fun facts, et **un mini-quiz en bas de fiche** (questions du pays affiché, à choix multiples, avec correction + explication). Éducatif, lisible par un enfant, pensé pour un duel Alexis/Emma.
+3. **Les Pays** — une fiche par pays : grande photo, capitale, monnaie, langue, population, histoire, fun facts, un bloc **« À l'arrivée »** (Pratique : visa, formalités, argent, prises, internet, apps, coutumes, urgences), un bloc **« Animaux à repérer »** (Bestiaire), un bloc **« Mots à connaître »** (Lexique, 20 mots avec écriture locale + prononciation), et **un mini-quiz en bas de fiche**. Éducatif, lisible par un enfant, pensé pour un duel Alexis/Emma.
 4. **Le Carnet** — feed **Instagram** (reels + posts) via widget **Behold.so**. Réutilisable en bandeau sur d'autres pages.
 5. **Galerie** — agrège **toutes les photos/vidéos du champ `photos` des escales** (source unique = la sheet, pas de double saisie). Grille graphique, lightbox.
+6. **Nos hôtels** — liste chronologique propre de tous les hébergements (lue depuis le Parcours) : escale, dates, nom de l'hôtel, **adresse**, lien de réservation, statut de confirmation, et **bouton « Voir sur le plan »** (ouvre Google/Apple Maps via `lat`/`lng`). Pensée pour que la famille **et les grands-parents** suivent facilement où on dort. C'est une vue dédiée, distincte de la timeline du Parcours.
+7. **Les trajets** — pense-bête transport (lu depuis `Transports`) : liste chronologique de tous les vols/bus/bateaux avec date, trajet, horaires, compagnie, n° de vol et **statut de résa** (voir d'un coup d'œil ce qui est encore « à trouver »). Sans références de réservation.
 
 **Carte animée** (Leaflet ou MapLibre) : le tracé relie les escales dans l'ordre et s'allume selon le statut — passé en plein, escale en cours qui pulse, futur en pointillé. Élément signature du site.
 
@@ -66,6 +94,20 @@ L'identité visuelle vient d'**AMHE** (initiales A·M·H·E + jeu de mots avec �
 - ⚠️ Les **données dans les maquettes sont des fixtures bidon** (Thaïlande/Vietnam/Angkor) : les vraies données sont dans `parcours.csv` / `pays.csv` / `quiz.csv`.
 - Contraintes **structurelles** : photo full-bleed, beaucoup d'air, hiérarchie typo claire, mobile-first, grandes zones tactiles, perf (Lighthouse vert), animations sobres (`prefers-reduced-motion` respecté).
 
+## UI/UX
+
+- **Navigation mobile = barre d'onglets en bas** (Accueil · Parcours · Pays · Hôtels · « + » pour Carnet/Galerie/Trajets), pas de menu burger. Utilisateurs : enfants et grands-parents, au pouce.
+- **Skeleton loaders obligatoires** : les CSV sont fetchés côté client → prévoir des squelettes élégants pendant le chargement, jamais de page blanche ni de saut de layout.
+- **Cache local de la dernière donnée chargée** (localStorage) : si pas de réseau (bus en Mongolie…), le site affiche les dernières données connues avec un indicateur discret « hors ligne ».
+- **PWA légère** : manifest + icônes pour « Ajouter à l'écran d'accueil ». Le site doit se vivre comme une app.
+- **Accueil à états selon la phase du voyage** : avant le 04/07 = compte à rebours ; pendant = bloc Live ; après le 27/08 = récap (compteurs finaux, carte complète).
+- **Signature visuelle** : l'audace se dépense sur les éléments AMHE distinctifs (jetons par pays, tampons, tracé pointillé de la carte) — le reste reste sobre et discipliné. Éviter que la base « crème + serif + accent chaud » ressemble à un template générique : c'est la signature qui différencie.
+
+## Partage & SEO (portée volontairement limitée)
+
+- **Priorité n°1 : Open Graph** — le site sera partagé sur WhatsApp (grands-parents). Chaque page a `og:title`, `og:description` et une **belle `og:image`** (l'accueil : visuel AMHE du voyage). Tester le rendu du lien partagé.
+- Basiques : `<title>`/meta par page, sitemap, URLs propres. **Pas plus** : site perso sous sous-chemin, aucun enjeu de ranking. Pas de llms.txt ni d'optimisation GEO.
+
 ## i18n
 
 FR d'abord. Mettre en place la structure i18n d'Astro pour pouvoir ajouter l'EN plus tard **sans refactor**. Ne PAS bloquer la V1 sur la traduction.
@@ -76,6 +118,8 @@ Stratégie photo à deux niveaux, pour avoir un max de belles images sans coller
 
 1. **Photo perso prioritaire** — si un champ photo (`hotel_photo`, `photos`, `photo_hero`) contient une URL dans la sheet, on l'affiche. Les photos du voyage passent toujours devant.
 2. **Fallback automatique via API photo gratuite (Pexels)** — sinon, le site va chercher une image à partir du champ `photo_query` de l'escale / du pays. Légal, gratuit, hotlinkable, et ça couvre les 26 escales + 7 pays sans travail manuel.
+
+> **Photos d'hôtels** : pas de récup auto depuis Booking (aucune API publique, scraping fragile et contraire aux CGU). Pour montrer le *vrai* hôtel, Hugo colle une URL dans `hotel_photo` (à réserver aux hôtels qui comptent). Sinon, fallback Pexels sur le nom de la ville.
 
 - Clé API Pexels en variable d'environnement (jamais en dur). Unsplash possible en alternative.
 - Créditer la source si l'API le demande (petit crédit discret).
@@ -116,7 +160,7 @@ On modifie une ligne de l'onglet `Parcours` dans la Google Sheet depuis le tél�
 3. Accueil : carte animée + bloc Live + compteurs (tout dérivé du Parcours).
 4. Page **Le Parcours** (timeline + hôtels + médias + météo Open-Meteo).
 5. Page **Les Pays** (fiches evergreen + mini-quiz en bas de fiche).
-6. Page **Le Carnet** (widget Insta Behold) + page **Galerie** (agrège les photos du Parcours).
+6. Page **Le Carnet** (widget Insta Behold) + page **Galerie** (agrège les photos du Parcours) + page **Nos hôtels** (liste + clic-vers-le-plan).
 7. Direction artistique / polish.
 
 > Avant de coder une étape : énoncer le plan court et le critère de "c'est bon". Modifications chirurgicales, simplicité d'abord. Demander si ambigu (une question à la fois).
