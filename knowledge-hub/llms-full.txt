@@ -7,7 +7,7 @@ Localisation : Chennevières-sur-Marne, Île-de-France, France.
 Parcours : 17 ans chez Son-Vidéo.com (n°1 français HiFi/home-cinéma en ligne) — achats, vente, stratégie commerciale, marketing/communication, partenariats ; croissance de 10 à 62 M€. Depuis 2024 : DG de Cobra (oct. 2024), éditeur & directeur de publication de Haute Fidélité (janv. 2025, magazine de référence 30+ ans relancé), fondateur de HL Consulting (juil. 2024). Enseignant marketing à Creapole-ESDI. Passionné de musique, cinéma et culture japonaise (Japan Expo 2004-2009).
 LinkedIn : https://www.linkedin.com/in/hugo-lahutte — X : https://x.com/hugolh_ai
 
-Document généré automatiquement depuis le contenu du site (scripts/build_llms_full.py). Dernière mise à jour : 2026-11-30
+Document généré automatiquement depuis le contenu du site (scripts/build_llms_full.py). Dernière mise à jour : 2026-12-01
 
 
 ================================================================
@@ -24,31 +24,31 @@ Une sélection de Hugo Lahutte ↗Un seul abonnement Telegram.Retrouve les trois
 S’abonner sur Telegram ↗01 / La veille quotidienne sur Telegram
 Le Radar iA.
 Toute la veille et ses sources →Modèles, agents, recherche et usages concrets : six nouvelles récentes, avec leurs dates et leurs sources.
-Dernière sélection : 2026-11-29
-- 0129.11.2026
-Mistral lance ses Managed Agents en préversion publique
-Mistral ouvre en préversion publique ses « Managed Agents », conçus pour faire tourner des agents en production de façon plus fiable. La démonstration s'appuie sur un agent basé sur Mistral Large 4 confronté à une faille de sécurité.
-Source : @MistralAI · mistral · agents · produit · automatisation
-- 0229.11.2026
-Perplexity : 70% de la consommation vient désormais des agents
-Perplexity indique que la majorité de l'usage de sa plateforme s'est déplacée de la recherche classique (Ask) vers ses agents (Computer et Teammates), qui réalisent des tâches multi-étapes en arrière-plan. La nouvelle fonction Teammates double déjà son volume en quelques jours.
-Source : @AravSrinivas · agents · produit
-- 0329.11.2026
-Perplexity ajoute un « Code Quality Auditor » à ses Teammates
-Perplexity propose un nouvel agent capable d'auditer du code généré par IA pour repérer bugs, failles et gaspillage de tokens. Dans l'exemple cité, il aurait identifié des fuites de configuration et réduit fortement une facture d'API. Disponible sur le web pour les utilisateurs de Perplexity Computer.
-Source : @AskPerplexity · agents · produit · automatisation
-- 0429.11.2026
-Shopify annonce un Black Friday record
-Shopify revendique un Black Friday record pour ses marchands et se prépare au Cyber Monday. L'info illustre le poids croissant du e-commerce et des outils associés pendant le pic d'achats de fin d'année.
-Source : @harleyf · shopify · commerce · vente
-- 0529.11.2026
-Perplexity prépare des explications techniques en vidéo
-Perplexity annonce une prochaine fonctionnalité permettant de générer des vidéos pédagogiques expliquant des concepts d'ingénierie, bientôt accessible à tous les utilisateurs via Computer.
-Source : @AravSrinivas · produit · recherche
-- 0628.11.2026
-Black Friday : record de 7,6 milliards $ pour les marchands Shopify
-Shopify annonce un Black Friday record avec 7,6 milliards de dollars de ventes en une seule journée, culminant à 6,8 millions de dollars par minute. Un signal fort de la vigueur du e-commerce indépendant pendant la période des fêtes.
-Source : @tobi · produit · commerce · shopify · vente
+Dernière sélection : 2026-11-30
+- 0130.11.2026
+Mistral publie Clipstral, un modèle multimodal open-weight
+Mistral lance Clipstral (Mistral Multimodal Embed), un modèle ouvert de 1,2 milliard de paramètres qui place images, vidéos et textes multilingues dans un même espace de représentation. Il revendique les meilleures performances de recherche image/vidéo parmi les modèles ouverts jusqu'à 4B et tourne sur un seul GPU H100/H200, y compris en interne.
+Source : @MistralAI · mistral · modeles · open-source · recherche
+- 0230.11.2026
+Claude déploie Projects en bêta pour les offres Team et Enterprise
+Anthropic ouvre en bêta la fonction Projects sur ses plans Team et Enterprise. L'idée : confier une tâche volumineuse à Claude (réponse à un appel d'offres, migration de code) qu'il découpe en plusieurs fils exécutés en parallèle.
+Source : @claudeai · anthropic · produit · agents · automatisation
+- 0330.11.2026
+Qwen lance un modèle vocal temps réel en duplex intégral
+Alibaba présente Qwen-Audio-3.1-Live, un modèle de parole temps réel conçu pour les conversations en duplex intégral et la collaboration sur des tâches. Il gère mieux les interruptions et les tours de parole, et vise des usages comme le service client, l'éducation et les assistants embarqués.
+Source : @Alibaba_Qwen · modeles · produit · service-client
+- 0430.11.2026
+Dario Amodei détaille cinq principes pour légiférer sur l'IA
+Le patron d'Anthropic publie la suite de son essai « We Must Pace the Frontier » et propose cinq principes de régulation, dont un « frein » à l'auto-amélioration récursive pour garder l'humain dans la boucle. Il indique aussi qu'Anthropic a retardé d'au moins six semaines le pré-entraînement de son prochain modèle pour renforcer sécurité et alignement.
+Source : @DarioAmodei · anthropic · politique-ia · modeles
+- 0530.11.2026
+OpenAI propose des limites à la superintelligence
+OpenAI publie deux principes affirmant que les humains doivent rester aux commandes et qu'il faut encadrer jusqu'où une IA peut dépasser l'intelligence humaine. Sam Altman détaille l'idée de limites évolutives sur la puissance de la superintelligence, liées aux progrès de la sûreté.
+Source : @OpenAI · openai · politique-ia
+- 0630.11.2026
+Perplexity lance un agent qui transforme un site web en application mobile
+Perplexity introduit « Mobile Developer », un agent qui convertit l'URL d'un site en application iOS et Android. Il reconstruit chaque page avec le contenu réel, teste dans des émulateurs et fournit un aperçu live via QR code. Disponible pour les utilisateurs de Perplexity Computer.
+Source : @AskPerplexity · produit · agents · no-code · commerce
 Rejoindre Le Radar iA sur Telegram ↗
 Une sélection issue de la veille quotidienne. Remonte aux sources pour approfondir.
 02 / L’actualité IA à écouter
