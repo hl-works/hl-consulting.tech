@@ -7,7 +7,7 @@ Location: Chennevières-sur-Marne, Île-de-France, France.
 Background: 17 years at Son-Vidéo.com (France's #1 HiFi/home cinema e-retailer) — purchasing, sales, commercial strategy, marketing/communications, partnerships; growth from €10M to €62M. Since 2024: CEO of Cobra (Oct. 2024), publisher & editorial director of Haute Fidélité (Jan. 2025, 30+ year reference magazine relaunched), founder of HL Consulting (Jul. 2024). Marketing lecturer at Creapole-ESDI. Passionate about music, cinema, and Japanese culture (Japan Expo 2004–2009).
 LinkedIn: https://www.linkedin.com/in/hugo-lahutte — X: https://x.com/hugolh_ai
 
-Document generated automatically from the site content (scripts/build_llms_full.py). Last updated: 2026-12-01
+Document generated automatically from the site content (scripts/build_llms_full.py). Last updated: 2026-12-02
 
 
 ================================================================
@@ -25,31 +25,31 @@ Selected by Hugo Lahutte ↗One Telegram subscription.Follow all three formats t
 Join on Telegram ↗01 / Daily news on Telegram
 Le Radar iA.
 All updates and sources →Models, agents, research and practical uses: six recent items, with dates and source links.
-Latest selection: 2026-11-30
-- 0130.11.2026
-Mistral publie Clipstral, un modèle multimodal open-weight
-Mistral lance Clipstral (Mistral Multimodal Embed), un modèle ouvert de 1,2 milliard de paramètres qui place images, vidéos et textes multilingues dans un même espace de représentation. Il revendique les meilleures performances de recherche image/vidéo parmi les modèles ouverts jusqu'à 4B et tourne sur un seul GPU H100/H200, y compris en interne.
-Source : @MistralAI · mistral · modeles · open-source · recherche
-- 0230.11.2026
-Claude déploie Projects en bêta pour les offres Team et Enterprise
-Anthropic ouvre en bêta la fonction Projects sur ses plans Team et Enterprise. L'idée : confier une tâche volumineuse à Claude (réponse à un appel d'offres, migration de code) qu'il découpe en plusieurs fils exécutés en parallèle.
-Source : @claudeai · anthropic · produit · agents · automatisation
-- 0330.11.2026
-Qwen lance un modèle vocal temps réel en duplex intégral
-Alibaba présente Qwen-Audio-3.1-Live, un modèle de parole temps réel conçu pour les conversations en duplex intégral et la collaboration sur des tâches. Il gère mieux les interruptions et les tours de parole, et vise des usages comme le service client, l'éducation et les assistants embarqués.
-Source : @Alibaba_Qwen · modeles · produit · service-client
-- 0430.11.2026
-Dario Amodei détaille cinq principes pour légiférer sur l'IA
-Le patron d'Anthropic publie la suite de son essai « We Must Pace the Frontier » et propose cinq principes de régulation, dont un « frein » à l'auto-amélioration récursive pour garder l'humain dans la boucle. Il indique aussi qu'Anthropic a retardé d'au moins six semaines le pré-entraînement de son prochain modèle pour renforcer sécurité et alignement.
-Source : @DarioAmodei · anthropic · politique-ia · modeles
-- 0530.11.2026
-OpenAI propose des limites à la superintelligence
-OpenAI publie deux principes affirmant que les humains doivent rester aux commandes et qu'il faut encadrer jusqu'où une IA peut dépasser l'intelligence humaine. Sam Altman détaille l'idée de limites évolutives sur la puissance de la superintelligence, liées aux progrès de la sûreté.
-Source : @OpenAI · openai · politique-ia
-- 0630.11.2026
-Perplexity lance un agent qui transforme un site web en application mobile
-Perplexity introduit « Mobile Developer », un agent qui convertit l'URL d'un site en application iOS et Android. Il reconstruit chaque page avec le contenu réel, teste dans des émulateurs et fournit un aperçu live via QR code. Disponible pour les utilisateurs de Perplexity Computer.
-Source : @AskPerplexity · produit · agents · no-code · commerce
+Latest selection: 2026-12-02
+- 0102.12.2026
+OpenAI lance GPT-6.2 Cyber et étend son partenariat avec AWS
+OpenAI présente GPT-6.2 Cyber, un modèle orienté cybersécurité plus économe en tokens, et débloque jusqu'à 25 millions de dollars de crédits AWS pour des usages de sécurité dans les secteurs essentiels. Le modèle sera accessible en avant-première via l'API OpenAI, Codex et Amazon Bedrock.
+Source : @OpenAI · openai · modeles · hardware
+- 0201.12.2026
+Google DeepMind publie CellGemma, un modèle ouvert pour la recherche sur le cancer
+Google dévoile CellGemma, un modèle open-weights (licence Apache 2.0) qui prédit la réaction des cellules humaines aux médicaments pour accélérer le criblage de traitements avant les tests en laboratoire. Léger, il tourne sur un seul GPU et a déjà aidé à identifier des pistes contre des cellules cancéreuses résistantes.
+Source : @sundarpichai · google · modeles · open-source · recherche
+- 0301.12.2026
+Black Friday–Cyber Monday : 18,1 milliards de dollars pour les marchands Shopify
+Shopify annonce 18,1 milliards de dollars de ventes sur le week-end BFCM, en hausse de 24 % sur un an. 94 millions d'acheteurs, 25 500 premières ventes de nouveaux commerçants et des commandes issues des canaux IA multipliées par 6,6 par rapport à l'an dernier.
+Source : @tobi · produit · commerce · shopify · vente
+- 0401.12.2026
+Amazon revient dans la course avec Ergo, un modèle de code open-weights
+Amazon lance Ergo, un modèle de génération de code à poids ouverts qu'il présente comme surpassant les autres modèles ouverts américains sur plusieurs tests de programmation. Un retour remarqué d'Amazon dans la compétition des modèles.
+Source : @emollick · modeles · open-source
+- 0501.12.2026
+Meta ouvre les commandes du Muse Charm à 299 dollars
+Meta commence à commercialiser le Muse Charm, un petit appareil de la taille d'une paume qui fait tourner son agent Muse sans smartphone. Vendu 299 dollars, il arrive pour les fêtes, bien avant l'appareil d'OpenAI et Jony Ive attendu en 2027.
+Source : @alexandr_wang · meta · produit · hardware
+- 0601.12.2026
+Gemini grignote la part de dépenses d'OpenAI et Anthropic
+Selon les données de plusieurs plateformes (Vercel AI Gateway, OpenRouter), les modèles Google Gemini, notamment la version Neon, gagnent du terrain auprès des développeurs et captent pour la première fois en 2026 davantage de dépenses que ceux d'Anthropic sur un week-end.
+Source : @rauchg · google · openai · anthropic · modeles
 Follow Le Radar iA on Telegram ↗
 A selection from the daily watch. Follow the source links for context.
 02 / AI news in audio
