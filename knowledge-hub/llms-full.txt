@@ -24,31 +24,31 @@ Une sélection de Hugo Lahutte ↗Un seul abonnement Telegram.Retrouve les trois
 S’abonner sur Telegram ↗01 / La veille quotidienne sur Telegram
 Le Radar iA.
 Toute la veille et ses sources →Modèles, agents, recherche et usages concrets : six nouvelles récentes, avec leurs dates et leurs sources.
-Dernière sélection : 2026-12-03
-- 0103.12.2026
+Dernière sélection : 2026-12-04
+- 0104.12.2026
+Alibaba lance Qwen4-35B-A3B en open-weight
+Alibaba publie Qwen4-35B-A3B, un modèle multimodal MoE (35B de paramètres, 3B activés) sous licence Apache 2.0, avec contexte natif d'un million de tokens. Il tourne sur un seul GPU en version quantifiée et vise les tâches agentiques et le déploiement local en entreprise.
+Source : @Alibaba_Qwen · open-source · modeles · agents · automatisation
+- 0204.12.2026
+Google sort Gemini 4 Live et sa traduction vocale temps réel
+Google dévoile Gemini 4 Live et Gemini 4 Live Translate, des modèles vocaux qui démarrent la réponse en 0,39 seconde et traduisent plus de 70 langues via n'importe quel casque. Les fonctions arrivent sur les lunettes connectées de Google le 10 décembre.
+Source : @amasad · google · modeles · produit
+- 0304.12.2026
+OpenAI à environ 50 Md$ de revenus annualisés, sous ses prévisions
+Selon le WSJ, OpenAI a terminé novembre autour de 50 milliards de dollars de revenus annualisés, stable sur deux mois et près de 20 % en dessous de ses prévisions internes. La publicité dans ChatGPT atteindrait 3 milliards de dollars de revenus annualisés.
+Source : @rowancheung · openai · produit
+- 0403.12.2026
 Statement commun des géants tech sur la cryptographie post-quantique
 Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle soutiennent conjointement les recommandations du gouvernement américain pour migrer vers les standards de cryptographie post-quantique du NIST. L'annonce fait suite à une analyse d'Anthropic sur de potentielles attaques quantiques contre le chiffrement actuel.
 Source : @OpenAI · politique-ia · recherche
-- 0203.12.2026
+- 0503.12.2026
 Claude disponible sur site via les AWS AI Factories
 Anthropic permet désormais de faire tourner Claude directement dans les centres de données des organisations, dans les régions autorisées. Les prompts et réponses restent dans l'infrastructure du client, qu'AWS construit et exploite. OpenAI propose en parallèle une offre similaire via Amazon Bedrock.
 Source : @claudeai · anthropic · produit · hardware
-- 0302.12.2026
-OpenAI lance GPT-6.2 Cyber et étend son partenariat avec AWS
-OpenAI présente GPT-6.2 Cyber, un modèle orienté cybersécurité plus économe en tokens, et débloque jusqu'à 25 millions de dollars de crédits AWS pour des usages de sécurité dans les secteurs essentiels. Le modèle sera accessible en avant-première via l'API OpenAI, Codex et Amazon Bedrock.
-Source : @OpenAI · openai · modeles · hardware
-- 0402.12.2026
-Google lance Gemini 4 Live et Gemini 4 Live Translate
-Google déploie deux nouveaux modèles audio natifs : Gemini 4 Live, plus de 3x plus rapide que la version précédente pour des conversations vocales naturelles, et Gemini 4 Live Translate pour la traduction parlée dans plus de 70 langues. Disponibles dès maintenant via l'API Gemini, avec clonage de voix et vidéo proactive.
-Source : @sundarpichai · google · modeles · produit · service-client
-- 0502.12.2026
-OpenAI étend son partenariat avec Salesforce
-OpenAI enrichit son intégration avec Salesforce : un plugin apporte les workflows de vente, marketing et revenue operations dans ChatGPT et les agents proactifs « dots ». Les équipes peuvent déléguer des tâches et répondre plus vite aux clients, dans le respect des permissions existantes. Salesforce déploiera aussi ChatGPT Enterprise et Codex en interne.
-Source : @OpenAI · openai · agents · produit · vente · marketing · service-client
-- 0602.12.2026
-Jeff Dean lève 1,2 milliard de dollars pour DiscoLoop
-Jeff Dean annonce une levée d'amorçage de 1,2 milliard de dollars pour DiscoLoop, sa nouvelle société dédiée à l'accélération de la science et de l'ingénierie. Fondée en août avec Oriol Vinyals, Quoc Le et Sanjay Ghemawat, l'entreprise compte déjà plus de 40 personnes et réunit des investisseurs de premier plan.
-Source : @JeffDean · talents · recherche
+- 0603.12.2026
+Microsoft met à jour son modèle de transcription MAI Transcribe 2.5
+Microsoft présente MAI Transcribe 2.5, qu'il revendique comme leader sur plusieurs classements multilingues et dans l'audio bruité ou accentué. Le modèle serait nettement plus rapide que ses concurrents, toujours à 0,10 $ par heure d'audio, disponible via Foundry, OpenRouter et Vercel.
+Source : @mustafasuleyman · modeles · produit · automatisation
 Rejoindre Le Radar iA sur Telegram ↗
 Une sélection issue de la veille quotidienne. Remonte aux sources pour approfondir.
 02 / L’actualité IA à écouter
