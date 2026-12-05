@@ -7,7 +7,7 @@ Localisation : Chennevières-sur-Marne, Île-de-France, France.
 Parcours : 17 ans chez Son-Vidéo.com (n°1 français HiFi/home-cinéma en ligne) — achats, vente, stratégie commerciale, marketing/communication, partenariats ; croissance de 10 à 62 M€. Depuis 2024 : DG de Cobra (oct. 2024), éditeur & directeur de publication de Haute Fidélité (janv. 2025, magazine de référence 30+ ans relancé), fondateur de HL Consulting (juil. 2024). Enseignant marketing à Creapole-ESDI. Passionné de musique, cinéma et culture japonaise (Japan Expo 2004-2009).
 LinkedIn : https://www.linkedin.com/in/hugo-lahutte — X : https://x.com/hugolh_ai
 
-Document généré automatiquement depuis le contenu du site (scripts/build_llms_full.py). Dernière mise à jour : 2026-12-04
+Document généré automatiquement depuis le contenu du site (scripts/build_llms_full.py). Dernière mise à jour : 2026-12-05
 
 
 ================================================================
@@ -24,31 +24,31 @@ Une sélection de Hugo Lahutte ↗Un seul abonnement Telegram.Retrouve les trois
 S’abonner sur Telegram ↗01 / La veille quotidienne sur Telegram
 Le Radar iA.
 Toute la veille et ses sources →Modèles, agents, recherche et usages concrets : six nouvelles récentes, avec leurs dates et leurs sources.
-Dernière sélection : 2026-12-04
-- 0104.12.2026
+Dernière sélection : 2026-12-05
+- 0105.12.2026
+Gemini 4 Neon : forte dynamique chez Google
+Google indique que son modèle Gemini 4 Neon, lancé il y a deux semaines, a franchi 100 000 milliards de tokens cumulés sur ses API. Sundar Pichai évoque aussi un doublement des abonnements payants Google AI Ultra et un usage record de l'application Gemini.
+Source : @sundarpichai · google · modeles · produit
+- 0205.12.2026
+Nvidia rate l'échéance de son rapport trimestriel
+Selon Gary Marcus, Nvidia n'a pas publié son rapport financier trimestriel à temps, évoquant des « faiblesses matérielles » dans son reporting financier. Des remarques critiques émanant d'une commission de la Chambre sur le rôle de Jensen Huang en matière de sécurité nationale sont également citées.
+Source : @GaryMarcus · hardware · politique-ia
+- 0305.12.2026
+Des découvertes IA fragilisent certaines cryptographies
+Des agences américaines ont indiqué le 2 décembre que des découvertes récentes dopées à l'IA affectent certains systèmes de chiffrement actuels, sans menace immédiate généralisée. Le risque « stocker maintenant, déchiffrer plus tard » préoccupe pour les données sensibles à long terme, et pousse à la transition post-quantique.
+Source : @RamaswmySridhar · recherche · politique-ia
+- 0405.12.2026
+Un boîtier à 3 499 $ pour une IA locale personnelle
+Greg Isenberg présente un petit ordinateur à 3 499 $, conçu par un jeune de 19 ans, qui utilise une IA locale pour apprendre les habitudes de son utilisateur (clés oubliées, jours de stress, etc.). Il y voit l'émergence d'une nouvelle catégorie d'appareils IA personnels.
+Source : @gregisenberg · hardware · produit
+- 0504.12.2026
 Alibaba lance Qwen4-35B-A3B en open-weight
 Alibaba publie Qwen4-35B-A3B, un modèle multimodal MoE (35B de paramètres, 3B activés) sous licence Apache 2.0, avec contexte natif d'un million de tokens. Il tourne sur un seul GPU en version quantifiée et vise les tâches agentiques et le déploiement local en entreprise.
 Source : @Alibaba_Qwen · open-source · modeles · agents · automatisation
-- 0204.12.2026
+- 0604.12.2026
 Google sort Gemini 4 Live et sa traduction vocale temps réel
 Google dévoile Gemini 4 Live et Gemini 4 Live Translate, des modèles vocaux qui démarrent la réponse en 0,39 seconde et traduisent plus de 70 langues via n'importe quel casque. Les fonctions arrivent sur les lunettes connectées de Google le 10 décembre.
 Source : @amasad · google · modeles · produit
-- 0304.12.2026
-OpenAI à environ 50 Md$ de revenus annualisés, sous ses prévisions
-Selon le WSJ, OpenAI a terminé novembre autour de 50 milliards de dollars de revenus annualisés, stable sur deux mois et près de 20 % en dessous de ses prévisions internes. La publicité dans ChatGPT atteindrait 3 milliards de dollars de revenus annualisés.
-Source : @rowancheung · openai · produit
-- 0403.12.2026
-Statement commun des géants tech sur la cryptographie post-quantique
-Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle soutiennent conjointement les recommandations du gouvernement américain pour migrer vers les standards de cryptographie post-quantique du NIST. L'annonce fait suite à une analyse d'Anthropic sur de potentielles attaques quantiques contre le chiffrement actuel.
-Source : @OpenAI · politique-ia · recherche
-- 0503.12.2026
-Claude disponible sur site via les AWS AI Factories
-Anthropic permet désormais de faire tourner Claude directement dans les centres de données des organisations, dans les régions autorisées. Les prompts et réponses restent dans l'infrastructure du client, qu'AWS construit et exploite. OpenAI propose en parallèle une offre similaire via Amazon Bedrock.
-Source : @claudeai · anthropic · produit · hardware
-- 0603.12.2026
-Microsoft met à jour son modèle de transcription MAI Transcribe 2.5
-Microsoft présente MAI Transcribe 2.5, qu'il revendique comme leader sur plusieurs classements multilingues et dans l'audio bruité ou accentué. Le modèle serait nettement plus rapide que ses concurrents, toujours à 0,10 $ par heure d'audio, disponible via Foundry, OpenRouter et Vercel.
-Source : @mustafasuleyman · modeles · produit · automatisation
 Rejoindre Le Radar iA sur Telegram ↗
 Une sélection issue de la veille quotidienne. Remonte aux sources pour approfondir.
 02 / L’actualité IA à écouter
