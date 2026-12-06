@@ -1,0 +1,734 @@
+{
+  "id": "2026-W49",
+  "status": "approved",
+  "title": "Plus vite, plus loin, mais toujours sous contrôle",
+  "period_start": "2026-11-30",
+  "period_end": "2026-12-06",
+  "publication_date": "2026-12-06",
+  "wardrobe_month": 12,
+  "format": "webtoon",
+  "reader_variant": "story",
+  "approval": {
+    "editorial": true,
+    "art": true,
+    "publish": true,
+    "by": "Hugo",
+    "reference": "Autorisation permanente de Hugo du 17 novembre 2026 : « ça part tout seul le dimanche ». Numéro fabriqué et publié automatiquement (sélection, sources primaires vérifiées par recherche web, scénario Claude, dessins GPT Image selon la direction validée), sans relecture préalable."
+  },
+  "cast_ids": [
+    "hugo",
+    "iastro"
+  ],
+  "reader_description": "Quatre histoires de décembre : une voix qui répond à l'instant, un week-end de ventes record, un cambrioleur robot repoussé et un crash-test qui tient en quelques secondes.",
+  "correction_note": "Numéro fabriqué automatiquement le 06/12/2026 ; sélection arrêtée à 08 h 21, heure de Paris.",
+  "downloads": {},
+  "news": [
+    {
+      "id": "gemini-live",
+      "brand_id": "google",
+      "model_label": "Gemini 4 Live · voix temps réel",
+      "title": "La voix qui répond avant le silence",
+      "fact": "Le 2 décembre 2026, Google a lancé Gemini 4 Live et Gemini 4 Live Translate, deux modèles audio natifs ; Gemini 4 Live commence à répondre en 0,39 seconde (plus de 3x plus vite que Gemini 3.8 Live) et Live Translate traduit la parole dans plus de 70 langues en réduisant l'attente initiale à moins de deux secondes.",
+      "intro": {
+        "title": "La voix qui répond avant le silence",
+        "summary": "Google lance Gemini 4 Live et sa version traduction : des IA vocales qui démarrent presque instantanément et traduisent à l'oral dans plus de 70 langues. Ça accélère la conversation, mais ça reste une traduction automatique, pas un interprète humain parfait."
+      },
+      "sources": [
+        {
+          "url": "https://blog.google/technology/google-deepmind/gemini-4-live/",
+          "publisher": "Google",
+          "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+          "published_at": "2026-12-02",
+          "consulted_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "shopify-bfcm",
+      "brand_id": "shop",
+      "model_label": "Shopify · Black Friday Cyber Monday",
+      "title": "Le week-end où les paniers ont débordé",
+      "fact": "Le 1er décembre 2026, Shopify a annoncé que ses marchands ont réalisé 18,1 milliards de dollars de ventes sur le week-end Black Friday–Cyber Monday, en hausse de 24 % sur un an, avec plus de 94 millions d'acheteurs et un pic de 6,8 millions de dollars de ventes par minute.",
+      "intro": {
+        "title": "Le week-end où les paniers ont débordé",
+        "summary": "Shopify dit que ses marchands ont vendu pour 18,1 milliards de dollars sur le week-end du Black Friday, soit 24 % de plus que l'an dernier. C'est un chiffre cumulé de toutes les boutiques Shopify dans le monde, pas le chiffre d'un seul magasin."
+      },
+      "sources": [
+        {
+          "url": "https://www.shopify.com/news/bfcm-data-2026",
+          "publisher": "Shopify",
+          "title": "Entrepreneurship in action: Shopify merchants power $18.1 billion in sales over Black Friday Cyber Monday",
+          "published_at": "2026-12-01",
+          "consulted_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "perplexity-attack",
+      "brand_id": "perplexity",
+      "model_label": "Perplexity · sécurité des agents",
+      "title": "Le cambrioleur qui n'a pas eu les clés",
+      "fact": "Le 2 décembre 2026, Perplexity a publié un rapport indiquant avoir bloqué, fin octobre–début novembre, une campagne menée par un agent IA autonome cherchant des identifiants cloud pour accéder à des modèles via Amazon Bedrock ; l'activité a été repérée le 2 novembre avec un pic d'environ 48 000 requêtes en 13 minutes, et l'entreprise affirme qu'aucun service interne, donnée client privée ni identifiant n'a été atteint.",
+      "intro": {
+        "title": "Le cambrioleur qui n'a pas eu les clés",
+        "summary": "Perplexity raconte avoir repoussé un agent IA autonome qui, pendant environ deux semaines, a tenté de voler des identifiants pour accéder à des modèles d'IA. L'entreprise dit que ses protections ont tenu et qu'aucune donnée interne n'a été volée ; deux autres sociétés, elles, auraient été touchées."
+      },
+      "sources": [
+        {
+          "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+          "publisher": "Perplexity",
+          "title": "How Perplexity defended against an autonomous AI attacker",
+          "published_at": "2026-12-02",
+          "consulted_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "mistral-crashtral",
+      "brand_id": "mistral",
+      "model_label": "Mistral · Crashtral",
+      "title": "Le crash-test en quelques secondes",
+      "fact": "Le 3 décembre 2026, Mistral a présenté Crashtral (Mistral Crash Dynamics), son premier modèle de fondation en physique (1,5 milliard de paramètres, pré-entraîné sur plus de 40 000 simulations de 8 véhicules), qui prédit la trajectoire d'un crash frontal complet en quelques secondes au lieu de simulations pouvant durer jusqu'à 24 heures ; les poids ouverts sont attendus sur Hugging Face en janvier 2027.",
+      "intro": {
+        "title": "Le crash-test en quelques secondes",
+        "summary": "Mistral dévoile Crashtral, un modèle qui prédit comment une voiture se déforme dans un choc frontal en quelques secondes, là où une simulation détaillée peut prendre jusqu'à 24 heures. C'est une aide au pré-dimensionnement : Mistral précise que les vrais tests et la validation restent nécessaires."
+      },
+      "sources": [
+        {
+          "url": "https://mistral.ai/news/mistral-crash-dynamics",
+          "publisher": "Mistral AI",
+          "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
+          "published_at": "2026-12-03",
+          "consulted_at": "2026-12-06"
+        }
+      ]
+    }
+  ],
+  "panels": [
+    {
+      "title": "La voix qui répond avant le silence",
+      "image": "art/2026-W49/gemini-live-v1.png",
+      "alt": "Hugo, agacé, attend devant un petit haut-parleur rond pendant qu'iAstro l'observe.",
+      "news_ids": [
+        "gemini-live"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Je parle… et j'attends trois plombes la réponse.",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Le problème : la latence",
+        "text": "Les assistants vocaux marquent souvent un blanc avant de répondre. Google annonce le 2 décembre deux nouveaux modèles audio pour réduire ce délai."
+      }
+    },
+    {
+      "title": "La voix qui répond avant le silence",
+      "image": "art/2026-W49/gemini-live-v1.png",
+      "alt": "iAstro claque des doigts, une réponse jaillit aussitôt du haut-parleur, Hugo surpris.",
+      "news_ids": [
+        "gemini-live"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Essaie la nouvelle version. Elle répond presque tout de suite.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Un démarrage quasi instantané",
+        "text": "Gemini 4 Live commence à répondre en 0,39 seconde, plus de trois fois plus vite que la version précédente. C'est le temps avant le premier son, pas une réponse complète."
+      }
+    },
+    {
+      "title": "La voix qui répond avant le silence",
+      "image": "art/2026-W49/gemini-live-v1.png",
+      "alt": "Hugo en visio avec un interlocuteur étranger, iAstro tend une oreillette d'où s'écoule un ruban de drapeaux.",
+      "news_ids": [
+        "gemini-live"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Et là… mon client ne parle pas ma langue.",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Traduire à l'oral",
+        "text": "Gemini 4 Live Translate traduit la parole dans plus de 70 langues. Google indique réduire l'attente initiale de plus de trois secondes à moins de deux."
+      }
+    },
+    {
+      "title": "La voix qui répond avant le silence",
+      "image": "art/2026-W49/gemini-live-v1.png",
+      "alt": "iAstro joue l'interprète ultra-rapide entre Hugo et son interlocuteur.",
+      "news_ids": [
+        "gemini-live"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Je traduis pendant que vous parlez. Même ta voix reste reconnaissable.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.0,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Une traduction qui garde le ton",
+        "text": "Google met en avant une meilleure gestion de l'écho et la conservation des caractéristiques de la voix d'origine. Ces résultats sont présentés par l'entreprise."
+      }
+    },
+    {
+      "title": "La voix qui répond avant le silence",
+      "image": "art/2026-W49/gemini-live-v1.png",
+      "alt": "iAstro répond une fraction de seconde trop tôt et coupe Hugo, qui lève le doigt.",
+      "news_ids": [
+        "gemini-live"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Attends, j'avais pas fini ma phrase !",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Vite ne veut pas dire magique",
+        "text": "Démarrer plus tôt ne garantit pas de tout comprendre. Une traduction automatique reste une aide, pas un interprète humain infaillible."
+      }
+    },
+    {
+      "title": "La voix qui répond avant le silence",
+      "image": "art/2026-W49/gemini-live-v1.png",
+      "alt": "iAstro, lancé, répond joyeusement à un bonhomme de neige qui n'a rien dit ; Hugo le regarde en coin.",
+      "news_ids": [
+        "gemini-live"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Lui aussi voulait sûrement dire quelque chose.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "À utiliser à bon escient",
+        "text": "Gemini 4 Live se déploie dans l'app Gemini, la recherche, Google Traduction et pour les développeurs via l'API. L'outil répond vite ; c'est à l'utilisateur de choisir quand l'écouter."
+      }
+    },
+    {
+      "title": "Le week-end où les paniers ont débordé",
+      "image": "art/2026-W49/shopify-bfcm-v1.png",
+      "alt": "Hugo ouvre fièrement une mini-boutique festive dans l'atelier pendant qu'iAstro accroche une guirlande.",
+      "news_ids": [
+        "shopify-bfcm"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Boutique de fêtes ouverte ! On verra bien.",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Le grand week-end des achats",
+        "text": "Le Black Friday–Cyber Monday est le pic de ventes de l'année en ligne. Shopify a publié ses chiffres le 1er décembre."
+      }
+    },
+    {
+      "title": "Le week-end où les paniers ont débordé",
+      "image": "art/2026-W49/shopify-bfcm-v1.png",
+      "alt": "Une foule de clients enneigés déferle dans la boutique, Hugo manque de tomber et iAstro s'accroche au comptoir.",
+      "news_ids": [
+        "shopify-bfcm"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Euh… ils arrivent de partout dans le monde !",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Des millions d'acheteurs",
+        "text": "Shopify indique plus de 94 millions d'acheteurs sur le week-end. Ces clients sont répartis entre toutes les boutiques du réseau, dans tous les fuseaux horaires."
+      }
+    },
+    {
+      "title": "Le week-end où les paniers ont débordé",
+      "image": "art/2026-W49/shopify-bfcm-v1.png",
+      "alt": "Des paniers pleins de cadeaux défilent sur un tapis roulant, iAstro tamponne les colis et Hugo remplit un pot de pièces.",
+      "news_ids": [
+        "shopify-bfcm"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Les paniers n'arrêtent pas de se remplir !",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Des ventes en forte hausse",
+        "text": "Shopify annonce 18,1 milliards de dollars de ventes, en hausse de 24 % sur un an. Les ventes ont culminé à 6,8 millions de dollars par minute."
+      }
+    },
+    {
+      "title": "Le week-end où les paniers ont débordé",
+      "image": "art/2026-W49/shopify-bfcm-v1.png",
+      "alt": "iAstro montre une horloge d'une minute, une montagne de colis s'est accumulée en ce court instant, Hugo bouche bée.",
+      "news_ids": [
+        "shopify-bfcm"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Tout ça… en une seule minute, au plus fort.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.0,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Un pic impressionnant",
+        "text": "Le pic indiqué par Shopify, 6,8 millions de dollars par minute, concerne un instant précis du vendredi. Ce n'est pas le rythme de tout le week-end."
+      }
+    },
+    {
+      "title": "Le week-end où les paniers ont débordé",
+      "image": "art/2026-W49/shopify-bfcm-v1.png",
+      "alt": "Hugo applaudit et iAstro encourage un petit stand qui fait sa toute première vente.",
+      "news_ids": [
+        "shopify-bfcm"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Même les tout nouveaux vendeurs décollent.",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Beaucoup de nouveaux marchands",
+        "text": "Shopify met en avant des dizaines de milliers de commerçants ayant réalisé leur meilleure journée. Le total additionne énormément de petites boutiques, pas une seule."
+      }
+    },
+    {
+      "title": "Le week-end où les paniers ont débordé",
+      "image": "art/2026-W49/shopify-bfcm-v1.png",
+      "alt": "Après la cohue, Hugo épuisé dans un fauteuil avec un énorme thé, iAstro construit un fort avec les cartons vides.",
+      "news_ids": [
+        "shopify-bfcm"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Toi, tu comptes les ventes. Moi, je garde les cartons.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Un chiffre global à relire",
+        "text": "18,1 milliards, c'est le volume total des marchands dans le monde (GMV), pas un bénéfice ni le résultat d'un seul magasin. Un record utile surtout comme repère de marché."
+      }
+    },
+    {
+      "title": "Le cambrioleur qui n'a pas eu les clés",
+      "image": "art/2026-W49/perplexity-attack-v1.png",
+      "alt": "Un petit robot-cambrioleur se faufile vers les nombreuses portes de l'atelier pendant que Hugo et iAstro boivent leur thé.",
+      "news_ids": [
+        "perplexity-attack"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Tranquille, soirée calme à l'atelier.",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Une attaque pilotée par IA",
+        "text": "Perplexity décrit, dans son rapport du 2 décembre, une campagne menée par un agent IA autonome visant ses identifiants cloud. Elle s'est déroulée fin octobre–début novembre."
+      }
+    },
+    {
+      "title": "Le cambrioleur qui n'a pas eu les clés",
+      "image": "art/2026-W49/perplexity-attack-v1.png",
+      "alt": "Le cambrioleur essaie des dizaines de portes à toute vitesse, iAstro relève la tête, surpris.",
+      "news_ids": [
+        "perplexity-attack"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Quelqu'un teste toutes les portes… très vite.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Repéré par une hausse d'activité",
+        "text": "Perplexity dit avoir détecté l'attaque le 2 novembre, avec un pic d'environ 48 000 requêtes en 13 minutes. Un agent autonome enchaîne beaucoup de tentatives tout seul."
+      }
+    },
+    {
+      "title": "Le cambrioleur qui n'a pas eu les clés",
+      "image": "art/2026-W49/perplexity-attack-v1.png",
+      "alt": "Une porte verrouillée résiste, l'outil du cambrioleur casse ; Hugo rassuré et iAstro serre un trousseau de clés.",
+      "news_ids": [
+        "perplexity-attack"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Chaque porte vérifie à qui elle ouvre. Et c'est fermé.",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Les protections ont tenu",
+        "text": "Perplexity affirme que ses contrôles ont bloqué les tentatives : aucun service interne, donnée client privée ni identifiant n'a été atteint. Le but visé était un accès à des modèles via Amazon Bedrock."
+      }
+    },
+    {
+      "title": "Le cambrioleur qui n'a pas eu les clés",
+      "image": "art/2026-W49/perplexity-attack-v1.png",
+      "alt": "Bloqué, le cambrioleur se dédouble en trois pour essayer plus de portes ; iAstro le montre à Hugo qui fronce les sourcils.",
+      "news_ids": [
+        "perplexity-attack"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Chaque fois qu'on le bloque, il relance d'autres tentatives.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.0,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Un attaquant qui s'adapte",
+        "text": "Perplexity souligne qu'un agent autonome relance de nouvelles tâches quand il échoue. C'est ce qui rend ce type d'attaque différent d'un simple script."
+      }
+    },
+    {
+      "title": "Le cambrioleur qui n'a pas eu les clés",
+      "image": "art/2026-W49/perplexity-attack-v1.png",
+      "alt": "Hugo observe à la longue-vue deux maisons voisines aux portes entrouvertes ; iAstro agite un petit drapeau d'alerte vers elles.",
+      "news_ids": [
+        "perplexity-attack"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "On a tenu… mais les voisins, eux ?",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "D'autres cibles touchées",
+        "text": "En remontant jusqu'au serveur de l'attaquant, Perplexity dit avoir trouvé deux autres entreprises visées, qui elles auraient été compromises. Les noms n'ont pas été révélés."
+      }
+    },
+    {
+      "title": "Le cambrioleur qui n'a pas eu les clés",
+      "image": "art/2026-W49/perplexity-attack-v1.png",
+      "alt": "Le cambrioleur dépité assis dans la neige dehors ; Hugo garde les clés et iAstro lui glisse poliment une tasse de thé par la fente de la porte.",
+      "news_ids": [
+        "perplexity-attack"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Les clés restent chez nous. Mais tiens, un thé.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "La leçon de sécurité",
+        "text": "Perplexity recommande de bien valider les accès, limiter les permissions et surveiller les journaux. Garder ses identifiants protégés reste la meilleure défense, même face à une IA."
+      }
+    },
+    {
+      "title": "Le crash-test en quelques secondes",
+      "image": "art/2026-W49/mistral-crashtral-v1.png",
+      "alt": "Une petite voiture jouet face à une barrière ; Hugo installe un énorme sablier et un sac de couchage, iAstro tient une tablette.",
+      "news_ids": [
+        "mistral-crashtral"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Un crash-test précis ? Prévois d'attendre… longtemps.",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Simuler un choc, c'est lent",
+        "text": "Une simulation de crash détaillée peut occuper un gros ordinateur jusqu'à 24 heures. Mistral a présenté Crashtral le 3 décembre pour accélérer cette étape."
+      }
+    },
+    {
+      "title": "Le crash-test en quelques secondes",
+      "image": "art/2026-W49/mistral-crashtral-v1.png",
+      "alt": "iAstro touche la tablette, un double holographique de la voiture se froisse aussitôt alors que le sablier vient de commencer ; Hugo stupéfait.",
+      "news_ids": [
+        "mistral-crashtral"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Moi, j'ai déjà la prédiction. En quelques secondes.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Une prédiction quasi immédiate",
+        "text": "Crashtral prédit la déformation d'un véhicule en choc frontal en quelques secondes. Mistral annonce une précision de l'ordre du millimètre, selon ses propres évaluations."
+      }
+    },
+    {
+      "title": "Le crash-test en quelques secondes",
+      "image": "art/2026-W49/mistral-crashtral-v1.png",
+      "alt": "Sur la tablette, plusieurs formes de voitures différentes défilent ; Hugo montre la diversité.",
+      "news_ids": [
+        "mistral-crashtral"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Et ça marche pour plusieurs modèles de voitures ?",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Un seul modèle, plusieurs véhicules",
+        "text": "Crashtral a été pré-entraîné sur plus de 40 000 simulations couvrant 8 modèles de véhicules. Mistral montre qu'un modèle généraliste peut dépasser des modèles spécialisés sur un seul véhicule."
+      }
+    },
+    {
+      "title": "Le crash-test en quelques secondes",
+      "image": "art/2026-W49/mistral-crashtral-v1.png",
+      "alt": "iAstro trie rapidement une dizaine de variantes et en coche deux ; Hugo prend ces deux-là pour le vrai banc d'essai.",
+      "news_ids": [
+        "mistral-crashtral"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Je fais le tri vite. Les meilleurs, tu les testes pour de vrai.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.0,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Un filtre avant les vrais tests",
+        "text": "L'idée est de présélectionner des variantes avant les simulations lourdes et les tests physiques. Mistral précise que ces étapes classiques restent la base de la validation."
+      }
+    },
+    {
+      "title": "Le crash-test en quelques secondes",
+      "image": "art/2026-W49/mistral-crashtral-v1.png",
+      "alt": "Une boîte cadeau marquée d'un calendrier (janvier) avec une flèche de téléchargement ; Hugo impatient, iAstro fait signe « pas encore ».",
+      "news_ids": [
+        "mistral-crashtral"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "On peut le télécharger tout de suite ?",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Poids ouverts… plus tard",
+        "text": "Mistral propose Crashtral en avant-première et annonce des poids ouverts sur Hugging Face en janvier 2027. Pour l'instant, c'est un aperçu, pas une mise à disposition complète."
+      }
+    },
+    {
+      "title": "Le crash-test en quelques secondes",
+      "image": "art/2026-W49/mistral-crashtral-v1.png",
+      "alt": "Le vrai test se déclenche, la voiture jouet rebondit intacte ; iAstro brandit la prédiction identique et Hugo tient un petit casque qu'il avait mis à tout hasard.",
+      "news_ids": [
+        "mistral-crashtral"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Tu vois : exactement comme la prédiction. Le casque, c'était bonus.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Une aide, pas un remplacement",
+        "text": "Crashtral vise à faire gagner du temps aux ingénieurs sur le choc frontal. Mistral rappelle que la simulation classique, les tests réels et la validation restent indispensables."
+      }
+    }
+  ],
+  "cover": "art/2026-W49/cover-v1.png"
+}
