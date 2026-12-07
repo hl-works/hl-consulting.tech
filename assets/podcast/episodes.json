@@ -1,6 +1,26 @@
 {
-  "archived_on": "2026-12-06",
+  "archived_on": "2026-12-07",
   "episodes": [
+    {
+      "date": "2026-12-07",
+      "version": "ae2356665a688955",
+      "short": {
+        "src": "/assets/podcast/archive/2026-12-07/short.mp3",
+        "seconds": 100,
+        "bytes": 2178263,
+        "sha256": "ad0a349095620fec78edd40cf2bdf774f75810898d380061f2722c6359f2de00",
+        "image": "/assets/podcast/archive/2026-12-07/short-cover-v2.jpg",
+        "image_sha256": "e0fd9d0f720f90de3e4c88627c0594b62b0566a9ae47141317afc986c5fd595b"
+      },
+      "full": {
+        "src": "/assets/podcast/archive/2026-12-07/full.mp3",
+        "seconds": 546,
+        "bytes": 11109106,
+        "sha256": "03898d76ef97a0c099532e21e11385957d1bf03e9607be3a82ef5e4daf723d99",
+        "image": "/assets/podcast/archive/2026-12-07/full-cover-v2.jpg",
+        "image_sha256": "595f438489f4ce9fc122430eab8b2d1be2b96dab7f809ab58258fb10ccc2add8"
+      }
+    },
     {
       "date": "2026-12-06",
       "version": "f4bbf98d56285881",
