@@ -7,7 +7,7 @@ Location: Chennevières-sur-Marne, Île-de-France, France.
 Background: 17 years at Son-Vidéo.com (France's #1 HiFi/home cinema e-retailer) — purchasing, sales, commercial strategy, marketing/communications, partnerships; growth from €10M to €62M. Since 2024: CEO of Cobra (Oct. 2024), publisher & editorial director of Haute Fidélité (Jan. 2025, 30+ year reference magazine relaunched), founder of HL Consulting (Jul. 2024). Marketing lecturer at Creapole-ESDI. Passionate about music, cinema, and Japanese culture (Japan Expo 2004–2009).
 LinkedIn: https://www.linkedin.com/in/hugo-lahutte — X: https://x.com/hugolh_ai
 
-Document generated automatically from the site content (scripts/build_llms_full.py). Last updated: 2026-12-07
+Document generated automatically from the site content (scripts/build_llms_full.py). Last updated: 2026-12-08
 
 
 ================================================================
@@ -27,29 +27,29 @@ Le Radar iA.
 All updates and sources →Models, agents, research and practical uses: six recent items, with dates and source links.
 Latest selection: 2026-12-07
 - 0107.12.2026
+Mistral lance Clipstral, un modèle d'embeddings multimodaux
+Mistral présente Clipstral, un modèle spécialisé de recherche visuelle issu de sa plateforme Forge. Dans l'exemple montré, il identifie rapidement des plants de tomates malades parmi 75 photos. Mistral affirme que ces modèles « forgés » spécialisés surpassent les modèles généralistes sur des tâches précises à moindre coût.
+Source : @MistralAI · mistral · modeles · recherche
+- 0207.12.2026
+Shopify relance son catalogue produits unifié
+Shopify réintroduit Shopify Catalog, présenté comme un index regroupant les produits du monde entier en un seul endroit. L'objectif est de faciliter la découverte et l'indexation des produits à l'échelle de la plateforme.
+Source : @ShopifyDevs · produit · commerce · shopify
+- 0307.12.2026
 Dario Amodei détaille la stratégie d'Anthropic sur la régulation de l'IA
 Le PDG d'Anthropic répond aux critiques de la communauté de la sécurité IA en retraçant l'historique de ses positions politiques (SB 1047, SB 53, cadre AAIF). Il réaffirme son soutien à des garde-fous stricts : tests obligatoires, audits, évaluateurs intégrés et mécanismes pour ralentir l'auto-amélioration des modèles.
 Source : @DarioAmodei · anthropic · politique-ia
-- 0207.12.2026
+- 0407.12.2026
+Perplexity confie l'essentiel de sa sécurité à des agents IA
+Perplexity détaille comment des agents IA assurent désormais la quasi-totalité de ses opérations de sécurité : tri des alertes, revue de code, validation de bug bounty, tests d'intrusion et préparation de correctifs. Une validation humaine reste exigée pour les actions sensibles comme la mise en quarantaine d'un appareil.
+Source : @perplexity_ai · agents · produit
+- 0507.12.2026
 Replit rachète l'équipe et les utilisateurs d'Anything
 Replit annonce l'acquisition de l'équipe Anything et accueille sa communauté d'utilisateurs sur sa plateforme de développement assistée par IA. Un mouvement de consolidation dans le secteur des outils de création d'applications no-code.
 Source : @amasad · produit · no-code · agents
-- 0307.12.2026
-Google pourrait peser sur les marges d'Anthropic
-Gary Marcus avance, en s'appuyant sur une information de The Information, que Google pourrait capter une part importante du marché d'Anthropic et tirer les prix vers le bas, menaçant la valorisation de l'entreprise. À prendre comme une analyse plutôt qu'un fait établi.
-Source : @GaryMarcus · anthropic · google
-- 0406.12.2026
-Perplexity Teammates : 1 million d'automatisations en un mois
-Un mois après son lancement, Perplexity annonce que ses agents « Teammates » ont réalisé plus d'un million d'automatisations pour 130 000 utilisateurs, dans près de 7 000 organisations. Ces agents représentent déjà 20 % des revenus de l'entreprise.
-Source : @AravSrinivas · produit · agents · automatisation
-- 0506.12.2026
-YouTube cessera de rémunérer les contenus 100 % générés par IA
-Selon Mustafa Suleyman, YouTube ne versera plus de royalties pour les œuvres entièrement générées par IA, une mesure visant à protéger les revenus des créateurs humains. Une décision qui pourrait inspirer d'autres plateformes.
-Source : @mustafasuleyman · google · politique-ia · produit
-- 0606.12.2026
-ChatGPT « dot » veut faire économiser de l'argent aux abonnés
-Sam Altman affirme qu'un agent ChatGPT (« dot ») peut rechercher des économies pour les abonnés Plus : résilier des abonnements inutilisés, trouver des remboursements éligibles ou négocier des tarifs. Il estime que les gains pourraient dépasser le coût de l'abonnement.
-Source : @sama · openai · produit · agents · automatisation
+- 0607.12.2026
+Deux nouveaux modèles de synthèse vocale en open weights
+Simon Willison a testé deux nouveaux modèles text-to-speech à poids ouverts tournant en local sur Mac, avec une interface incluant la transcription en direct générée via Claude. Un signe de la maturité croissante des outils vocaux open source.
+Source : @simonw · open-source · modeles
 Follow Le Radar iA on Telegram ↗
 A selection from the daily watch. Follow the source links for context.
 02 / AI news in audio
