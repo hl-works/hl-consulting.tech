@@ -7,7 +7,7 @@ Location: Chennevières-sur-Marne, Île-de-France, France.
 Background: 17 years at Son-Vidéo.com (France's #1 HiFi/home cinema e-retailer) — purchasing, sales, commercial strategy, marketing/communications, partnerships; growth from €10M to €62M. Since 2024: CEO of Cobra (Oct. 2024), publisher & editorial director of Haute Fidélité (Jan. 2025, 30+ year reference magazine relaunched), founder of HL Consulting (Jul. 2024). Marketing lecturer at Creapole-ESDI. Passionate about music, cinema, and Japanese culture (Japan Expo 2004–2009).
 LinkedIn: https://www.linkedin.com/in/hugo-lahutte — X: https://x.com/hugolh_ai
 
-Document generated automatically from the site content (scripts/build_llms_full.py). Last updated: 2026-12-09
+Document generated automatically from the site content (scripts/build_llms_full.py). Last updated: 2026-12-10
 
 
 ================================================================
@@ -25,31 +25,31 @@ Selected by Hugo Lahutte ↗One Telegram subscription.Follow all three formats t
 Join on Telegram ↗01 / Daily news on Telegram
 Le Radar iA.
 All updates and sources →Models, agents, research and practical uses: six recent items, with dates and source links.
-Latest selection: 2026-12-08
-- 0108.12.2026
-Google lance Nano Banana 3, son modèle d'image le plus précis
-Google DeepMind présente Nano Banana 3, un nouveau modèle de génération et d'édition d'images. Il permet d'isoler et modifier un objet précis, de décomposer une image en calques éditables, d'obtenir des fonds transparents et de contrôler couleurs (codes hex) et polices. Déployé dans l'app Gemini, Google Search et via l'API.
-Source : @demishassabis · google · modeles · produit · marketing · commerce
-- 0208.12.2026
-Meta publie Muse Ember 1.1, son petit modèle le plus efficace
-Meta met à jour son plus petit modèle, Muse Ember 1.1, qui gagne en performance sur les tâches d'agents, de code et multimodales pour environ moitié moins cher par tâche que la version 1.0. Gratuit jusqu'au 15 décembre, puis facturé à 0,07$/0,35$ par million de tokens en entrée/sortie.
-Source : @AIatMeta · meta · modeles · produit
-- 0308.12.2026
-Claude s'intègre à QuickBooks pour la comptabilité
-Anthropic ajoute une intégration QuickBooks à Claude : catégorisation des transactions, rapprochement des comptes et gestion des factures, avec validation humaine avant enregistrement. Disponible sur toutes les offres Claude aux États-Unis.
-Source : @claudeai · anthropic · produit · automatisation · service-client
-- 0408.12.2026
-Perplexity lance une offre dédiée à la cybersécurité
-Perplexity présente « Perplexity for Security » : six agents (« Teammates ») pré-configurés et des connecteurs natifs vers les outils des équipes sécurité. Ils enquêtent sur les alertes, tracent les fuites de données et contiennent les menaces, en demandant une validation avant toute action importante.
-Source : @AravSrinivas · produit · agents
-- 0508.12.2026
-OpenAI aide à corriger une faille .NET grâce à Codex
-OpenAI indique avoir aidé à identifier une vulnérabilité sérieuse dans .NET Framework sur Windows, découverte par Searchlight Cyber à l'aide de Codex et des modèles Daybreak. L'impact a été tracé jusqu'à Exchange et SharePoint, puis signalé à Microsoft qui a publié un correctif.
-Source : @OpenAI · openai · recherche
-- 0608.12.2026
-Microsoft appelle à une régulation de la sécurité de l'IA
-Microsoft, via son président Brad Smith, réclame des actions législatives sur cinq fronts : limites légales sur les capacités les plus dangereuses, évaluations gouvernementales des modèles de pointe, vérification des clients par les fournisseurs cloud, résilience face aux incidents et coopération internationale.
-Source : @satyanadella · politique-ia
+Latest selection: 2026-12-10
+- 0110.12.2026
+OpenAI met en avant GPT-6.2 Cyber pour l'analyse de failles de sécurité
+OpenAI affirme que son modèle spécialisé en cybersécurité peut analyser du code binaire pour détecter et corriger des vulnérabilités. Des partenaires comme Dell, Cisco et Nvidia testent ces capacités, et OpenAI propose un service de scan de binaires.
+Source : @gdb · openai · modeles · recherche
+- 0210.12.2026
+FLUX 3.1 génère des vidéos UGC à partir de références
+Un test montre FLUX 3.1 produisant des vidéos de type « ce que je porte » à partir de références (décor, personnage, produits), en nommant les marques. Potentiellement utile pour la création de contenus publicitaires.
+Source : @venturetwins · modeles · marketing · pub
+- 0310.12.2026
+Qwen 3.5 et Qwen 4 utilisables comme modèles locaux
+Simon Willison rapporte que les modèles Qwen 3.5 4B et Qwen 4 35B peuvent tourner en local pour piloter un agent de données : bonne maîtrise du SQL, le plus gros modèle pouvant même générer des tableaux de bord JavaScript.
+Source : @simonw · open-source · modeles
+- 0409.12.2026
+Claude lance Explore, une page pour partager et remixer des artefacts
+Anthropic introduit Explore, un espace où l'on peut découvrir des mini-applications créées par d'autres utilisateurs et en faire sa propre version. Les entreprises sur plans Team et Enterprise disposent d'une page privée ; certains observateurs y voient l'ébauche d'un nouvel « app store ».
+Source : @claudeai · anthropic · produit · no-code
+- 0509.12.2026
+HubSpot permet de configurer son portail via un connecteur MCP
+HubSpot déploie des connecteurs MCP qui permettent de configurer son CRM directement depuis un assistant comme Claude ou ChatGPT : création de propriétés, objets personnalisés, pipelines, sans ouvrir l'interface. Utile pour les admins et partenaires solutions.
+Source : @dharmesh · produit · automatisation · saas · marketing
+- 0609.12.2026
+Google déploie mondialement son agent Gemini pour les entreprises
+Sundar Pichai annonce le déploiement global de l'agent Gemini destiné aux usages professionnels. L'outil s'adresse aux entreprises souhaitant automatiser des tâches métier.
+Source : @sundarpichai · google · agents · produit
 Follow Le Radar iA on Telegram ↗
 A selection from the daily watch. Follow the source links for context.
 02 / AI news in audio
