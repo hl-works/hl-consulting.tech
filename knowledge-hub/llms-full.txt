@@ -7,7 +7,7 @@ Localisation : Chennevières-sur-Marne, Île-de-France, France.
 Parcours : 17 ans chez Son-Vidéo.com (n°1 français HiFi/home-cinéma en ligne) — achats, vente, stratégie commerciale, marketing/communication, partenariats ; croissance de 10 à 62 M€. Depuis 2024 : DG de Cobra (oct. 2024), éditeur & directeur de publication de Haute Fidélité (janv. 2025, magazine de référence 30+ ans relancé), fondateur de HL Consulting (juil. 2024). Enseignant marketing à Creapole-ESDI. Passionné de musique, cinéma et culture japonaise (Japan Expo 2004-2009).
 LinkedIn : https://www.linkedin.com/in/hugo-lahutte — X : https://x.com/hugolh_ai
 
-Document généré automatiquement depuis le contenu du site (scripts/build_llms_full.py). Dernière mise à jour : 2026-12-10
+Document généré automatiquement depuis le contenu du site (scripts/build_llms_full.py). Dernière mise à jour : 2026-12-11
 
 
 ================================================================
@@ -24,31 +24,31 @@ Une sélection de Hugo Lahutte ↗Un seul abonnement Telegram.Retrouve les trois
 S’abonner sur Telegram ↗01 / La veille quotidienne sur Telegram
 Le Radar iA.
 Toute la veille et ses sources →Modèles, agents, recherche et usages concrets : six nouvelles récentes, avec leurs dates et leurs sources.
-Dernière sélection : 2026-12-10
-- 0110.12.2026
-OpenAI met en avant GPT-6.2 Cyber pour l'analyse de failles de sécurité
-OpenAI affirme que son modèle spécialisé en cybersécurité peut analyser du code binaire pour détecter et corriger des vulnérabilités. Des partenaires comme Dell, Cisco et Nvidia testent ces capacités, et OpenAI propose un service de scan de binaires.
-Source : @gdb · openai · modeles · recherche
-- 0210.12.2026
-FLUX 3.1 génère des vidéos UGC à partir de références
-Un test montre FLUX 3.1 produisant des vidéos de type « ce que je porte » à partir de références (décor, personnage, produits), en nommant les marques. Potentiellement utile pour la création de contenus publicitaires.
-Source : @venturetwins · modeles · marketing · pub
-- 0310.12.2026
-Qwen 3.5 et Qwen 4 utilisables comme modèles locaux
-Simon Willison rapporte que les modèles Qwen 3.5 4B et Qwen 4 35B peuvent tourner en local pour piloter un agent de données : bonne maîtrise du SQL, le plus gros modèle pouvant même générer des tableaux de bord JavaScript.
-Source : @simonw · open-source · modeles
-- 0409.12.2026
-Claude lance Explore, une page pour partager et remixer des artefacts
-Anthropic introduit Explore, un espace où l'on peut découvrir des mini-applications créées par d'autres utilisateurs et en faire sa propre version. Les entreprises sur plans Team et Enterprise disposent d'une page privée ; certains observateurs y voient l'ébauche d'un nouvel « app store ».
-Source : @claudeai · anthropic · produit · no-code
-- 0509.12.2026
-HubSpot permet de configurer son portail via un connecteur MCP
-HubSpot déploie des connecteurs MCP qui permettent de configurer son CRM directement depuis un assistant comme Claude ou ChatGPT : création de propriétés, objets personnalisés, pipelines, sans ouvrir l'interface. Utile pour les admins et partenaires solutions.
-Source : @dharmesh · produit · automatisation · saas · marketing
-- 0609.12.2026
-Google déploie mondialement son agent Gemini pour les entreprises
-Sundar Pichai annonce le déploiement global de l'agent Gemini destiné aux usages professionnels. L'outil s'adresse aux entreprises souhaitant automatiser des tâches métier.
-Source : @sundarpichai · google · agents · produit
+Dernière sélection : 2026-12-11
+- 0111.12.2026
+Le projet de loi TRACE vise les modèles open source
+Deux élus américains ont déposé le TRACE Act, qui obligerait des plateformes comme Hugging Face et GitHub à identifier ceux qui publient ou téléchargent des modèles d'IA puissants liés à des rivaux étrangers comme la Chine. Des investisseurs alertent qu'un élargissement à tous les modèles ouverts limiterait l'IA à quelques fournisseurs.
+Source : @saranormous · politique-ia · open-source
+- 0211.12.2026
+Anthropic met à jour son rapport sur les risques
+Anthropic publie deux mises à jour de son rapport d'août 2026, reflétant comment ses modèles internes les plus récents ont modifié son évaluation de deux risques : la recherche en IA automatisée et le désalignement des modèles.
+Source : @AnthropicAI · anthropic · recherche · politique-ia
+- 0311.12.2026
+Dario Amodei nommé personnalité de l'année par TIME
+Le magazine TIME a désigné Dario Amodei, PDG d'Anthropic, comme sa personnalité de l'année 2026. Le choix fait débat, d'anciens employés d'Anthropic continuant d'exprimer des inquiétudes sur la trajectoire de l'entreprise.
+Source : @rowancheung · anthropic · talents
+- 0411.12.2026
+Un modèle de 32M de paramètres pour l'analyse de documents
+Un petit modèle de seulement 32 millions de paramètres, disponible sur Hugging Face, produit un balisage Markdown complet et une mise en page pour des documents numériques et scannés, incluant tableaux, champs de formulaire et formats complexes.
+Source : @jerryjliu0 · open-source · modeles · automatisation
+- 0510.12.2026
+Claude Duet quitte la preview et se généralise
+Anthropic rend disponible Claude Duet, un agent proactif qui surveille les outils connectés comme l'email et l'agenda et lance des tâches sans qu'on le lui demande. Il est accessible dans plus de 150 pays pour les forfaits Pro, Max, Ultra et Team, sans liste d'attente.
+Source : @claudeai · anthropic · agents · produit · automatisation · service-client
+- 0610.12.2026
+Google lance Gemini Transcribe 1 et Transcribe Live 1
+Google présente deux modèles de transcription audio : une version temps réel pour les agents vocaux (en tête du Voice Arena pour le streaming) et une version longue durée gérant jusqu'à 8 heures d'audio avec horodatage et séparation des locuteurs. Les deux acceptent jusqu'à 1000 termes personnalisés.
+Source : @sundarpichai · google · modeles · produit · service-client
 Rejoindre Le Radar iA sur Telegram ↗
 Une sélection issue de la veille quotidienne. Remonte aux sources pour approfondir.
 02 / L’actualité IA à écouter
