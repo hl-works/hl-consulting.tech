@@ -7,7 +7,7 @@ Localisation : Chennevières-sur-Marne, Île-de-France, France.
 Parcours : 17 ans chez Son-Vidéo.com (n°1 français HiFi/home-cinéma en ligne) — achats, vente, stratégie commerciale, marketing/communication, partenariats ; croissance de 10 à 62 M€. Depuis 2024 : DG de Cobra (oct. 2024), éditeur & directeur de publication de Haute Fidélité (janv. 2025, magazine de référence 30+ ans relancé), fondateur de HL Consulting (juil. 2024). Enseignant marketing à Creapole-ESDI. Passionné de musique, cinéma et culture japonaise (Japan Expo 2004-2009).
 LinkedIn : https://www.linkedin.com/in/hugo-lahutte — X : https://x.com/hugolh_ai
 
-Document généré automatiquement depuis le contenu du site (scripts/build_llms_full.py). Dernière mise à jour : 2026-12-12
+Document généré automatiquement depuis le contenu du site (scripts/build_llms_full.py). Dernière mise à jour : 2026-12-13
 
 
 ================================================================
@@ -26,29 +26,29 @@ Le Radar iA.
 Toute la veille et ses sources →Modèles, agents, recherche et usages concrets : six nouvelles récentes, avec leurs dates et leurs sources.
 Dernière sélection : 2026-12-12
 - 0112.12.2026
+OpenAI lance GPT-6.3 Astra, disponible sur Perplexity
+OpenAI a sorti GPT-6.3 Astra, présenté comme un net progrès par rapport à la version 6.2 : meilleur score sur le benchmark WANDR (84,6%) pour moitié moins cher par tâche. Le modèle est intégré à Perplexity et à son environnement Computer pour les abonnés Max et Enterprise, et excelle notamment en génération de code, de jeux et de vidéos.
+Source : @perplexity_ai · openai · modeles · produit
+- 0212.12.2026
+a16z : l'IA fait grimper le chiffre d'affaires des petites entreprises
+Selon une analyse d'a16z, les petites entreprises ayant adopté l'IA en 2025 ont vu leur chiffre d'affaires croître d'environ 18% sur un an face à un groupe témoin. Le coût par token des agents a par ailleurs chuté (de 1$ à 0,12$ par million), grâce au cache et aux modèles open-weight.
+Source : @a16z · agents · recherche · automatisation · saas
+- 0312.12.2026
+L'IA de pointe devient un marché de volume
+Observation marquante du secteur : avec GPT-6.3, OpenAI a triplé les limites d'usage plutôt que d'augmenter ses prix. Signe que l'IA de frontière bascule vers une logique de volume plutôt que de tarification premium, ce qui pourrait réduire les coûts pour les entreprises utilisatrices.
+Source : @RamaswmySridhar · openai · modeles
+- 0412.12.2026
+Perplexity ajoute un mode multi-agents
+Perplexity a lancé une fonction multi-agents capable de répartir une tâche entre plusieurs agents spécialisés travaillant en parallèle, pour abattre en un seul prompt le travail d'une équipe d'analystes. L'outil s'appuie sur différents modèles comme Neon et Opus.
+Source : @AravSrinivas · produit · agents · automatisation
+- 0512.12.2026
+Génération de publicités vidéo entièrement par IA
+Des outils comme ScaleBot combinés aux derniers modèles permettent de produire des publicités vidéo complètes (choix des intervenants, script, montage) sans studio ni équipe de tournage. Une évolution pertinente pour les petites structures cherchant à réduire leurs coûts de production marketing.
+Source : @mikefutia · produit · marketing · pub · commerce
+- 0612.12.2026
 Perplexity propose Decider sur NVIDIA NIM
 Perplexity rend son modèle Decider accessible aux développeurs et entreprises via NVIDIA NIM.
 Source : @AravSrinivas · produit · hardware
-- 0211.12.2026
-OpenAI lance GPT-6.3 Astra
-OpenAI déploie GPT-6.3 Astra, présenté comme capable de réaliser des projets de bout en bout (code, design visuel, travail professionnel) et de produire des vidéos. Le modèle arrive dès maintenant avec un quota d'usage triplé pour les abonnés Plus, Pro et Business par rapport à GPT-6.2.
-Source : @OpenAI · openai · modeles · produit
-- 0311.12.2026
-Google : tour d'horizon des annonces de la semaine
-Google récapitule plusieurs sorties : Nano Banana 3 (génération et édition d'images plus précises), AlphaFold Kinome, l'extension de l'agent Gemini dans Workspace avec des mini-agents spécialisés, de nouveaux modèles de transcription vocale, et l'outil marketing Pomelli qui gagne trois formats vidéo (promo multi-scènes, best-of, démos produit).
-Source : @GoogleAI · google · modeles · produit · marketing
-- 0411.12.2026
-Google déploie des lunettes connectées avec Gemini
-Demis Hassabis annonce l'arrivée sur le marché de lunettes intelligentes intégrant Gemini, présentées comme une façon naturelle d'utiliser l'assistant au quotidien.
-Source : @demishassabis · google · produit · hardware
-- 0511.12.2026
-Le projet de loi TRACE vise les modèles open source
-Deux élus américains ont déposé le TRACE Act, qui obligerait des plateformes comme Hugging Face et GitHub à identifier ceux qui publient ou téléchargent des modèles d'IA puissants liés à des rivaux étrangers comme la Chine. Des investisseurs alertent qu'un élargissement à tous les modèles ouverts limiterait l'IA à quelques fournisseurs.
-Source : @saranormous · politique-ia · open-source
-- 0611.12.2026
-Anthropic met à jour son rapport sur les risques
-Anthropic publie deux mises à jour de son rapport d'août 2026, reflétant comment ses modèles internes les plus récents ont modifié son évaluation de deux risques : la recherche en IA automatisée et le désalignement des modèles.
-Source : @AnthropicAI · anthropic · recherche · politique-ia
 Rejoindre Le Radar iA sur Telegram ↗
 Une sélection issue de la veille quotidienne. Remonte aux sources pour approfondir.
 02 / L’actualité IA à écouter
