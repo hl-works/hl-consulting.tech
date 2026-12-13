@@ -1,0 +1,734 @@
+{
+  "id": "2026-W50",
+  "status": "approved",
+  "title": "Quatre nouveautés, un atelier bien rempli",
+  "period_start": "2026-12-07",
+  "period_end": "2026-12-13",
+  "publication_date": "2026-12-13",
+  "wardrobe_month": 12,
+  "format": "webtoon",
+  "reader_variant": "story",
+  "approval": {
+    "editorial": true,
+    "art": true,
+    "publish": true,
+    "by": "Hugo",
+    "reference": "Autorisation permanente de Hugo du 17 novembre 2026 : « ça part tout seul le dimanche ». Numéro fabriqué et publié automatiquement (sélection, sources primaires vérifiées par recherche web, scénario Claude, dessins GPT Image selon la direction validée), sans relecture préalable."
+  },
+  "cast_ids": [
+    "hugo",
+    "iastro"
+  ],
+  "reader_description": "Quatre histoires de décembre : une équipe plus rapide dans ChatGPT, un pinceau qui ne touche qu'un objet, un assistant qui agit tout seul (presque) et une boîte à retrouver n'importe quoi.",
+  "correction_note": "Numéro fabriqué automatiquement le 13/12/2026 ; sélection arrêtée à 08 h 22, heure de Paris.",
+  "downloads": {},
+  "news": [
+    {
+      "id": "astra",
+      "brand_id": "openai",
+      "model_label": "GPT-6.3 Astra · ChatGPT & Codex",
+      "title": "Plus vite, mais toujours bien rangé",
+      "fact": "Le 11 décembre 2026, OpenAI lance GPT-6.3 Astra, son nouveau modèle phare pour le code, le design visuel et le travail professionnel. Il se déploie dans ChatGPT et Codex pour les utilisateurs Plus, Pro, Business, Edu et Enterprise, et dans l'API sous le nom gpt-6.3-astra. OpenAI triple l'usage de GPT-6.3 Astra par rapport à GPT-6.2 Astra pour les abonnés Plus, Pro et Business.",
+      "intro": {
+        "title": "Plus vite, mais toujours bien rangé",
+        "summary": "OpenAI sort GPT-6.3 Astra, présenté comme plus fort en code, en design et en travail professionnel, avec trois fois plus d'usage qu'avant pour Plus, Pro et Business. Plus de quota ne veut pas dire travail mieux cadré : il faut toujours relire."
+      },
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "publisher": "OpenAI",
+          "title": "Introducing GPT-6.3 Astra",
+          "published_at": "2026-12-11",
+          "consulted_at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "nanobanana",
+      "brand_id": "google",
+      "model_label": "Nano Banana 3 · édition d'image",
+      "title": "Un pinceau qui ne touche qu'un objet",
+      "fact": "Le 8 décembre 2026, Google DeepMind a lancé Nano Banana 3, présenté comme son modèle d'image le plus précis. On peut isoler n'importe quel objet d'une image et le modifier pendant que le reste de la scène reste intact. Le modèle peut aussi décomposer une image plate en calques (fond, objets, texte). Il est déployé dans l'app Gemini, Google Search et l'API.",
+      "intro": {
+        "title": "Un pinceau qui ne touche qu'un objet",
+        "summary": "Google DeepMind sort Nano Banana 3, un modèle d'image plus précis : on choisit un seul objet et on le change sans refaire toute l'image, et on peut séparer l'image en calques. Précis ne veut pas dire magique : il faut bien désigner ce qu'on veut changer."
+      },
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "publisher": "Google",
+          "title": "Nano Banana 3 brings precise creative control to your images",
+          "published_at": "2026-12-08",
+          "consulted_at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "duet",
+      "brand_id": "anthropic",
+      "model_label": "Claude Duet · agent proactif",
+      "title": "L'assistant qui n'attend pas qu'on lui demande",
+      "fact": "Le 10 décembre 2026, Anthropic a fait sortir Claude Duet de sa preview de recherche : l'agent proactif est disponible dans plus de 150 pays pour les forfaits Pro, Max, Ultra et Team, sans liste d'attente. Duet surveille des outils connectés comme l'email et l'agenda et lance des tâches de lui-même. Les paiements et suppressions nécessitent toujours une approbation de l'utilisateur.",
+      "intro": {
+        "title": "L'assistant qui n'attend pas qu'on lui demande",
+        "summary": "Anthropic généralise Claude Duet, un agent qui surveille vos outils connectés (email, agenda) et lance des tâches sans qu'on le lui demande, dans plus de 150 pays. Proactif ne veut pas dire tout permis : les actions sensibles demandent votre feu vert."
+      },
+      "sources": [
+        {
+          "url": "https://claude.com/blog/claude-duet",
+          "publisher": "Anthropic",
+          "title": "Claude Duet is out of research preview",
+          "published_at": "2026-12-10",
+          "consulted_at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "clipstral",
+      "brand_id": "mistral",
+      "model_label": "Clipstral · recherche multimodale",
+      "title": "La boîte qui retrouve tout, image ou vidéo",
+      "fact": "Mistral a présenté Mistral Multimodal Embed, surnommé Clipstral, un modèle open-weight qui place images, vidéos et texte multilingue dans un même espace d'embedding, pour chercher à travers ces formats avec un seul modèle. Le 10 décembre 2026, Mistral l'a mis en avant pour le retail et la mode, où les détaillants peuvent l'ajuster à leur catalogue via Mistral Forge.",
+      "intro": {
+        "title": "La boîte qui retrouve tout, image ou vidéo",
+        "summary": "Mistral propose Clipstral, un modèle open-weight qui range images, vidéos et texte dans un même espace, pour retrouver une chose en la décrivant ou en montrant une photo. Ce n'est pas un moteur complet : c'est la brique qui classe et compare."
+      },
+      "sources": [
+        {
+          "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+          "publisher": "Mistral AI",
+          "title": "Introducing Mistral Multimodal Embed",
+          "published_at": "2026-11-30",
+          "consulted_at": "2026-12-13"
+        }
+      ]
+    }
+  ],
+  "panels": [
+    {
+      "title": "Plus vite, mais toujours bien rangé",
+      "image": "art/2026-W50/astra-v1.png",
+      "alt": "Hugo montre une vieille minuterie fêlée ; iAstro regarde les trois petites boîtes à outils fermées sur l'établi.",
+      "news_ids": [
+        "astra"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Ma vieille minuterie rame un peu…",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Un nouveau modèle phare",
+        "text": "Le 11 décembre 2026, OpenAI a lancé GPT-6.3 Astra, son nouveau modèle phare pour le code, le design visuel et le travail professionnel."
+      }
+    },
+    {
+      "title": "Plus vite, mais toujours bien rangé",
+      "image": "art/2026-W50/astra-v1.png",
+      "alt": "iAstro installe une minuterie neuve à trois cadrans ; Hugo, impressionné, se penche vers les trois boîtes qui lèvent des drapeaux.",
+      "news_ids": [
+        "astra"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Celle-là lance trois choses à la fois.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Où on le trouve",
+        "text": "GPT-6.3 Astra se déploie dans ChatGPT et Codex pour les utilisateurs Plus, Pro, Business, Edu et Enterprise, et dans l'API sous le nom gpt-6.3-astra."
+      }
+    },
+    {
+      "title": "Plus vite, mais toujours bien rangé",
+      "image": "art/2026-W50/astra-v1.png",
+      "alt": "Trois petites machines travaillent en même temps sur l'établi pendant que Hugo et iAstro supervisent.",
+      "news_ids": [
+        "astra"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Trois chantiers en même temps, génial !",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Plus d'usage qu'avant",
+        "text": "OpenAI triple l'usage de GPT-6.3 Astra par rapport à GPT-6.2 Astra pour les abonnés Plus, Pro et Business, sans coût supplémentaire."
+      }
+    },
+    {
+      "title": "Plus vite, mais toujours bien rangé",
+      "image": "art/2026-W50/astra-v1.png",
+      "alt": "Les trois petites réalisations alignées, bien finies ; iAstro approuve d'un hochement de tête, Hugo rayonne.",
+      "news_ids": [
+        "astra"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Et c'est plus rapide qu'avant.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.0,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Pensé pour le travail soigné",
+        "text": "OpenAI présente GPT-6.3 Astra comme plus fort sur le code, le design visuel et le travail professionnel. Les gains dépendront du travail demandé."
+      }
+    },
+    {
+      "title": "Plus vite, mais toujours bien rangé",
+      "image": "art/2026-W50/astra-v1.png",
+      "alt": "Les trois machines ont fini mais l'établi est couvert de sciure, de peinture et de vis renversées ; Hugo se fige, iAstro surpris penche la tête.",
+      "news_ids": [
+        "astra"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Trois fois plus vite… et trois fois plus de bazar.",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Vite ne veut pas dire rangé",
+        "text": "Notre bazar est une blague : plus de vitesse et de quota n'évitent pas de vérifier le résultat. Préciser et relire reste nécessaire."
+      }
+    },
+    {
+      "title": "Plus vite, mais toujours bien rangé",
+      "image": "art/2026-W50/astra-v1.png",
+      "alt": "Hugo et iAstro balaient ensemble l'établi en désordre, entourés de trois belles étagères finies.",
+      "news_ids": [
+        "astra"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "La vitesse, oui. Le balai, c'est nous.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "La relecture reste humaine",
+        "text": "Un modèle plus rapide fait gagner du temps, mais la vérification du travail reste à la charge de l'utilisateur."
+      }
+    },
+    {
+      "title": "Un pinceau qui ne touche qu'un objet",
+      "image": "art/2026-W50/nanobanana-v1.png",
+      "alt": "Sur l'établi, un petit diorama avec un oiseau en bois sur une branche ; iAstro tient un fin pinceau violet qui scintille.",
+      "news_ids": [
+        "nanobanana"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Je veux juste repeindre l'oiseau, pas tout refaire.",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Le modèle d'image le plus précis de Google",
+        "text": "Le 8 décembre 2026, Google DeepMind a lancé Nano Banana 3, présenté comme son modèle d'image le plus précis."
+      }
+    },
+    {
+      "title": "Un pinceau qui ne touche qu'un objet",
+      "image": "art/2026-W50/nanobanana-v1.png",
+      "alt": "iAstro touche l'oiseau avec le pinceau ; seul l'oiseau s'entoure d'un halo, la branche et la maison restent inchangées.",
+      "news_ids": [
+        "nanobanana"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Je touche juste l'oiseau. Le reste ne bouge pas.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Un objet à la fois",
+        "text": "On peut isoler n'importe quel objet d'une image et le modifier pendant que le reste de la scène reste intact."
+      }
+    },
+    {
+      "title": "Un pinceau qui ne touche qu'un objet",
+      "image": "art/2026-W50/nanobanana-v1.png",
+      "alt": "L'oiseau est désormais repeint en rouge, le reste du diorama est identique ; Hugo lève le pouce.",
+      "news_ids": [
+        "nanobanana"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Rouge, et seulement lui. Parfait.",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Le reste reste intact",
+        "text": "Le changement ne porte que sur l'objet désigné ; la composition autour n'est pas redessinée."
+      }
+    },
+    {
+      "title": "Un pinceau qui ne touche qu'un objet",
+      "image": "art/2026-W50/nanobanana-v1.png",
+      "alt": "iAstro sépare le diorama en trois calques transparents flottants : le fond, les objets et une étiquette ; Hugo observe, intrigué.",
+      "news_ids": [
+        "nanobanana"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Et je peux séparer l'image en calques.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.0,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Des calques séparés",
+        "text": "Le modèle peut décomposer une image plate en calques (fond, objets, texte) que l'on retouche un par un."
+      }
+    },
+    {
+      "title": "Un pinceau qui ne touche qu'un objet",
+      "image": "art/2026-W50/nanobanana-v1.png",
+      "alt": "Hugo agite le pinceau vaguement au-dessus de tout le diorama ; iAstro lève un doigt pour l'arrêter.",
+      "news_ids": [
+        "nanobanana"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Et si je peins tout d'un coup ?",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Où on le trouve",
+        "text": "Nano Banana 3 est déployé dans l'app Gemini, dans Google Search et via l'API."
+      }
+    },
+    {
+      "title": "Un pinceau qui ne touche qu'un objet",
+      "image": "art/2026-W50/nanobanana-v1.png",
+      "alt": "Tout le diorama est devenu violet, oiseau, branche et maison compris, avec une tache sur l'écharpe d'iAstro.",
+      "news_ids": [
+        "nanobanana"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Tu voulais un objet. Tu as repeint la maison.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Précis, si on vise bien",
+        "text": "Notre maison violette est une blague : l'outil est précis, mais il faut désigner clairement l'objet à changer."
+      }
+    },
+    {
+      "title": "L'assistant qui n'attend pas qu'on lui demande",
+      "image": "art/2026-W50/duet-v1.png",
+      "alt": "Un petit robot-aide mécanique en laiton arrive sur l'établi ; Hugo lit une fiche, iAstro observe, curieux.",
+      "news_ids": [
+        "duet"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Celui-là bosse même quand je ne demande rien ?",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Un agent proactif généralisé",
+        "text": "Le 10 décembre 2026, Anthropic a fait sortir Claude Duet de sa preview : l'agent est disponible dans plus de 150 pays pour les forfaits Pro, Max, Ultra et Team, sans liste d'attente."
+      }
+    },
+    {
+      "title": "L'assistant qui n'attend pas qu'on lui demande",
+      "image": "art/2026-W50/duet-v1.png",
+      "alt": "Le petit robot trie le courrier et coche l'agenda tout seul pendant que Hugo regarde ailleurs.",
+      "news_ids": [
+        "duet"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Il surveille le courrier et l'agenda, et il agit.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Ce que Duet surveille",
+        "text": "Duet surveille des outils connectés comme l'email et l'agenda et lance des tâches de lui-même, sans qu'on le lui demande."
+      }
+    },
+    {
+      "title": "L'assistant qui n'attend pas qu'on lui demande",
+      "image": "art/2026-W50/duet-v1.png",
+      "alt": "Hugo découvre son bureau déjà rangé et son thé servi par le petit robot ; iAstro approuve.",
+      "news_ids": [
+        "duet"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Bureau rangé, thé servi… pas mal !",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Disponible largement",
+        "text": "Duet fonctionne sur son propre ordinateur dans le cloud et est accessible sur iOS, Android, Mac et le web dans les forfaits concernés."
+      }
+    },
+    {
+      "title": "L'assistant qui n'attend pas qu'on lui demande",
+      "image": "art/2026-W50/duet-v1.png",
+      "alt": "Le petit robot s'approche d'un coffre marqué d'une pièce mais s'arrête et tend une carte avec un point d'interrogation à Hugo.",
+      "news_ids": [
+        "duet"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Pour l'argent, il doit d'abord te demander.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.0,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Les actions sensibles s'approuvent",
+        "text": "Les paiements et les suppressions nécessitent toujours une approbation de l'utilisateur ; Duet ne les effectue pas seul."
+      }
+    },
+    {
+      "title": "L'assistant qui n'attend pas qu'on lui demande",
+      "image": "art/2026-W50/duet-v1.png",
+      "alt": "Hugo fait non de la tête devant le coffre ; le robot range sa carte, iAstro rassuré lève le pouce.",
+      "news_ids": [
+        "duet"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Celui-là, tu ne l'ouvres pas sans moi.",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Vous gardez la main",
+        "text": "L'utilisateur peut interrompre l'agent et reprendre la main ; un contrôle vérifie les actions importantes au regard de la demande."
+      }
+    },
+    {
+      "title": "L'assistant qui n'attend pas qu'on lui demande",
+      "image": "art/2026-W50/duet-v1.png",
+      "alt": "Le petit robot a trop arrosé une plante en pot, devenue une mini-jungle ; Hugo perplexe, iAstro sourit avec un parapluie.",
+      "news_ids": [
+        "duet"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Proactif, oui. Parfois un peu trop.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Proactif, à encadrer",
+        "text": "Notre plante débordante est une blague : un agent qui agit seul rend service, mais il faut définir ce qu'il a le droit de faire."
+      }
+    },
+    {
+      "title": "La boîte qui retrouve tout, image ou vidéo",
+      "image": "art/2026-W50/clipstral-v1.png",
+      "alt": "L'atelier est envahi d'un tas mélangé de photos, de bandes de film et de petites fiches ; Hugo lève les bras, iAstro observe le tas.",
+      "news_ids": [
+        "clipstral"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Une photo, une vidéo, une note… tout est mélangé !",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Un modèle de recherche multimodale",
+        "text": "Mistral a présenté Clipstral, un modèle qui place images, vidéos et texte multilingue dans un même espace pour chercher à travers ces formats avec un seul modèle."
+      }
+    },
+    {
+      "title": "La boîte qui retrouve tout, image ou vidéo",
+      "image": "art/2026-W50/clipstral-v1.png",
+      "alt": "iAstro installe un meuble à tiroirs à fente unique ; photos, films et fiches s'y rangent ensemble.",
+      "news_ids": [
+        "clipstral"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Je range tout dans le même tiroir.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Un seul espace partagé",
+        "text": "Le modèle est open-weight et réunit les trois formats dans un même espace d'embedding, de sorte qu'une recherche peut porter sur tous à la fois."
+      }
+    },
+    {
+      "title": "La boîte qui retrouve tout, image ou vidéo",
+      "image": "art/2026-W50/clipstral-v1.png",
+      "alt": "Hugo décrit des lunettes par un pictogramme ; le tiroir ressort une photo et une bande de film correspondantes.",
+      "news_ids": [
+        "clipstral"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Je décris des lunettes, et il les retrouve ?",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Chercher par mots ou par image",
+        "text": "On peut retrouver un contenu en le décrivant avec des mots ou en montrant une photo ; le résultat peut venir de n'importe quel format."
+      }
+    },
+    {
+      "title": "La boîte qui retrouve tout, image ou vidéo",
+      "image": "art/2026-W50/clipstral-v1.png",
+      "alt": "iAstro adapte les étiquettes du meuble pour une boutique avec de petits pictogrammes de manteau, botte et tasse.",
+      "news_ids": [
+        "clipstral"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Et une boutique peut le régler pour son stock.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.0,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Ajustable au catalogue",
+        "text": "Le 10 décembre 2026, Mistral l'a mis en avant pour le retail et la mode : les détaillants peuvent l'ajuster à leur catalogue via Mistral Forge."
+      }
+    },
+    {
+      "title": "La boîte qui retrouve tout, image ou vidéo",
+      "image": "art/2026-W50/clipstral-v1.png",
+      "alt": "Hugo demande vaguement « le bon » ; le tiroir ressort une botte, une citrouille et une chaussette au hasard, iAstro lève le doigt.",
+      "news_ids": [
+        "clipstral"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Trouve-moi… le bon, quoi.",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Une brique, pas un moteur complet",
+        "text": "Clipstral fournit le classement et la comparaison des contenus ; il ne constitue pas à lui seul une application de recherche finie."
+      }
+    },
+    {
+      "title": "La boîte qui retrouve tout, image ou vidéo",
+      "image": "art/2026-W50/clipstral-v1.png",
+      "alt": "iAstro donne à Hugo une carte-image précise ; le tiroir sort aussitôt la bonne tasse, Hugo soulagé.",
+      "news_ids": [
+        "clipstral"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Décris bien, et il retrouve tout de suite.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "La qualité dépend de la demande",
+        "text": "Notre tiroir farceur est une blague : la recherche est efficace si l'on décrit clairement ce que l'on cherche."
+      }
+    }
+  ],
+  "cover": "art/2026-W50/cover-v1.png"
+}
