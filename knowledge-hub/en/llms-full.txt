@@ -7,7 +7,7 @@ Location: Chennevières-sur-Marne, Île-de-France, France.
 Background: 17 years at Son-Vidéo.com (France's #1 HiFi/home cinema e-retailer) — purchasing, sales, commercial strategy, marketing/communications, partnerships; growth from €10M to €62M. Since 2024: CEO of Cobra (Oct. 2024), publisher & editorial director of Haute Fidélité (Jan. 2025, 30+ year reference magazine relaunched), founder of HL Consulting (Jul. 2024). Marketing lecturer at Creapole-ESDI. Passionate about music, cinema, and Japanese culture (Japan Expo 2004–2009).
 LinkedIn: https://www.linkedin.com/in/hugo-lahutte — X: https://x.com/hugolh_ai
 
-Document generated automatically from the site content (scripts/build_llms_full.py). Last updated: 2026-12-13
+Document generated automatically from the site content (scripts/build_llms_full.py). Last updated: 2026-12-14
 
 
 ================================================================
@@ -25,31 +25,31 @@ Selected by Hugo Lahutte ↗One Telegram subscription.Follow all three formats t
 Join on Telegram ↗01 / Daily news on Telegram
 Le Radar iA.
 All updates and sources →Models, agents, research and practical uses: six recent items, with dates and source links.
-Latest selection: 2026-12-12
-- 0112.12.2026
-OpenAI lance GPT-6.3 Astra, disponible sur Perplexity
-OpenAI a sorti GPT-6.3 Astra, présenté comme un net progrès par rapport à la version 6.2 : meilleur score sur le benchmark WANDR (84,6%) pour moitié moins cher par tâche. Le modèle est intégré à Perplexity et à son environnement Computer pour les abonnés Max et Enterprise, et excelle notamment en génération de code, de jeux et de vidéos.
-Source : @perplexity_ai · openai · modeles · produit
-- 0212.12.2026
-a16z : l'IA fait grimper le chiffre d'affaires des petites entreprises
-Selon une analyse d'a16z, les petites entreprises ayant adopté l'IA en 2025 ont vu leur chiffre d'affaires croître d'environ 18% sur un an face à un groupe témoin. Le coût par token des agents a par ailleurs chuté (de 1$ à 0,12$ par million), grâce au cache et aux modèles open-weight.
-Source : @a16z · agents · recherche · automatisation · saas
-- 0312.12.2026
-L'IA de pointe devient un marché de volume
-Observation marquante du secteur : avec GPT-6.3, OpenAI a triplé les limites d'usage plutôt que d'augmenter ses prix. Signe que l'IA de frontière bascule vers une logique de volume plutôt que de tarification premium, ce qui pourrait réduire les coûts pour les entreprises utilisatrices.
-Source : @RamaswmySridhar · openai · modeles
-- 0412.12.2026
-Perplexity ajoute un mode multi-agents
-Perplexity a lancé une fonction multi-agents capable de répartir une tâche entre plusieurs agents spécialisés travaillant en parallèle, pour abattre en un seul prompt le travail d'une équipe d'analystes. L'outil s'appuie sur différents modèles comme Neon et Opus.
-Source : @AravSrinivas · produit · agents · automatisation
-- 0512.12.2026
-Génération de publicités vidéo entièrement par IA
-Des outils comme ScaleBot combinés aux derniers modèles permettent de produire des publicités vidéo complètes (choix des intervenants, script, montage) sans studio ni équipe de tournage. Une évolution pertinente pour les petites structures cherchant à réduire leurs coûts de production marketing.
-Source : @mikefutia · produit · marketing · pub · commerce
-- 0612.12.2026
-Perplexity propose Decider sur NVIDIA NIM
-Perplexity rend son modèle Decider accessible aux développeurs et entreprises via NVIDIA NIM.
-Source : @AravSrinivas · produit · hardware
+Latest selection: 2026-12-14
+- 0114.12.2026
+OpenAI lance GPT-6.3 Astra, salué pour sa compréhension visuelle
+OpenAI a déployé un nouveau modèle, GPT-6.3 Astra, qui suscite beaucoup de réactions. Des utilisateurs mettent en avant sa forte capacité d'analyse visuelle (par ex. annoter une vidéo de chantier et repérer des problèmes de sécurité) et son aisance sur les tâches multi-étapes et techniques.
+Source : @emollick · openai · modeles · produit
+- 0214.12.2026
+Tesla intègre les bots Grok dans ses véhicules
+Dans sa mise à jour de fin d'année, Tesla permet désormais d'accéder aux bots Grok (xAI) directement depuis la voiture. Elon Musk évoque aussi le Cybercab et les capacités robotaxi des véhicules équipés d'AI4.
+Source : @elonmusk · xai · produit
+- 0313.12.2026
+Les petites entreprises adoptant l'IA afficheraient une croissance plus rapide
+Selon des données partagées par a16z, les PME ayant adopté l'IA en 2025 seraient passées d'environ 5 % à 18 % de croissance de revenus en quatre mois, soit près de quatre fois plus vite que les cohortes de 2023-2024. À prendre avec recul, mais un signal intéressant pour les dirigeants.
+Source : @a16z · produit
+- 0413.12.2026
+HubSpot connecte Claude à sa plateforme marketing via MCP
+HubSpot montre comment piloter des campagnes directement depuis Claude grâce à un connecteur MCP : définition d'objectif, création de pages, emails et posts, lancement et suivi, sans naviguer entre les outils. Une illustration concrète des agents appliqués au marketing et à la vente.
+Source : @dharmesh · anthropic · agents · produit · marketing · service-client
+- 0513.12.2026
+Prix des tokens en baisse mais dépenses en hausse : le paradoxe de Jevons
+Des données d'a16z montrent que depuis avril, le coût par token a chuté d'environ 70 %, mais l'usage a été multiplié par 10, triplant au final les dépenses. En parallèle, la location de la plupart des GPU (H100, H200, B200) est devenue plus chère.
+Source : @a16z · hardware · recherche
+- 0613.12.2026
+Mise à jour du petit modèle Muse Ember 1.1
+Alexandr Wang annonce une mise à jour de Muse Ember 1.1, corrigeant des problèmes d'arrêt anticipé et de taux de cache. Ce modèle compact est présenté comme capable de tâches techniques complexes à très faible coût.
+Source : @alexandr_wang · modeles
 Follow Le Radar iA on Telegram ↗
 A selection from the daily watch. Follow the source links for context.
 02 / AI news in audio
