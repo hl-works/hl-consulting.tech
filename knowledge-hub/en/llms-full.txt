@@ -7,7 +7,7 @@ Location: Chennevières-sur-Marne, Île-de-France, France.
 Background: 17 years at Son-Vidéo.com (France's #1 HiFi/home cinema e-retailer) — purchasing, sales, commercial strategy, marketing/communications, partnerships; growth from €10M to €62M. Since 2024: CEO of Cobra (Oct. 2024), publisher & editorial director of Haute Fidélité (Jan. 2025, 30+ year reference magazine relaunched), founder of HL Consulting (Jul. 2024). Marketing lecturer at Creapole-ESDI. Passionate about music, cinema, and Japanese culture (Japan Expo 2004–2009).
 LinkedIn: https://www.linkedin.com/in/hugo-lahutte — X: https://x.com/hugolh_ai
 
-Document generated automatically from the site content (scripts/build_llms_full.py). Last updated: 2026-12-14
+Document generated automatically from the site content (scripts/build_llms_full.py). Last updated: 2026-12-15
 
 
 ================================================================
@@ -31,25 +31,25 @@ OpenAI lance GPT-6.3 Astra, salué pour sa compréhension visuelle
 OpenAI a déployé un nouveau modèle, GPT-6.3 Astra, qui suscite beaucoup de réactions. Des utilisateurs mettent en avant sa forte capacité d'analyse visuelle (par ex. annoter une vidéo de chantier et repérer des problèmes de sécurité) et son aisance sur les tâches multi-étapes et techniques.
 Source : @emollick · openai · modeles · produit
 - 0214.12.2026
-Tesla intègre les bots Grok dans ses véhicules
-Dans sa mise à jour de fin d'année, Tesla permet désormais d'accéder aux bots Grok (xAI) directement depuis la voiture. Elon Musk évoque aussi le Cybercab et les capacités robotaxi des véhicules équipés d'AI4.
-Source : @elonmusk · xai · produit
-- 0313.12.2026
-Les petites entreprises adoptant l'IA afficheraient une croissance plus rapide
-Selon des données partagées par a16z, les PME ayant adopté l'IA en 2025 seraient passées d'environ 5 % à 18 % de croissance de revenus en quatre mois, soit près de quatre fois plus vite que les cohortes de 2023-2024. À prendre avec recul, mais un signal intéressant pour les dirigeants.
-Source : @a16z · produit
-- 0413.12.2026
-HubSpot connecte Claude à sa plateforme marketing via MCP
-HubSpot montre comment piloter des campagnes directement depuis Claude grâce à un connecteur MCP : définition d'objectif, création de pages, emails et posts, lancement et suivi, sans naviguer entre les outils. Une illustration concrète des agents appliqués au marketing et à la vente.
-Source : @dharmesh · anthropic · agents · produit · marketing · service-client
-- 0513.12.2026
-Prix des tokens en baisse mais dépenses en hausse : le paradoxe de Jevons
-Des données d'a16z montrent que depuis avril, le coût par token a chuté d'environ 70 %, mais l'usage a été multiplié par 10, triplant au final les dépenses. En parallèle, la location de la plupart des GPU (H100, H200, B200) est devenue plus chère.
-Source : @a16z · hardware · recherche
-- 0613.12.2026
-Mise à jour du petit modèle Muse Ember 1.1
-Alexandr Wang annonce une mise à jour de Muse Ember 1.1, corrigeant des problèmes d'arrêt anticipé et de taux de cache. Ce modèle compact est présenté comme capable de tâches techniques complexes à très faible coût.
-Source : @alexandr_wang · modeles
+OpenAI lance Skydive, le contrôle de l'ordinateur à la voix dans ChatGPT
+OpenAI déploie Skydive, une nouvelle fonction de l'application ChatGPT pour macOS qui permet de piloter son ordinateur en parlant ou en écrivant, avec une exécution décrite comme très rapide. Le déploiement commence pour les utilisateurs Pro (hors EEE, UK, Suisse) et Business Premium.
+Source : @OpenAI · openai · produit · agents · automatisation
+- 0314.12.2026
+Gemini devient un agent qui gère vos tâches en continu
+Google déploie une nouvelle expérience de l'application Gemini: un agent qui réalise des tâches en arrière-plan à travers vos apps et le web dans un fil unique, avec Gemini Live capable d'agir sur ce que vous voyez. Intégration iMessage et notifications proactives incluses.
+Source : @demishassabis · google · produit · agents · automatisation
+- 0414.12.2026
+DeepSeek publie V4.1-Flash-1214
+DeepSeek met en ligne son modèle V4.1-Flash-1214 sur web, app et API, avec de meilleures capacités agentiques, des appels d'outils en parallèle et une réduction du temps de traitement. Il rivalise avec des modèles open-source bien plus gros tout en restant derrière les modèles propriétaires de pointe.
+Source : @deepseek_ai · modeles · open-source · agents
+- 0514.12.2026
+OpenAI publie sa réflexion sur les limites à la compréhension humaine de l'IA
+OpenAI partage sa position sur le maintien du contrôle humain face aux capacités croissantes des modèles: rendre le travail des modèles plus compréhensible, préserver la responsabilité humaine et garder la recherche sous direction humaine. L'entreprise reconnaît des questions ouvertes sur quand ralentir le développement.
+Source : @OpenAI · openai · politique-ia · recherche
+- 0614.12.2026
+Claude crée des widgets d'écran d'accueil sur mobile
+Anthropic lance en bêta sur iOS et Android une fonction permettant de décrire un widget (notes de réunion, tableau de score…) pour que Claude le construise. Les widgets peuvent se connecter à une app et se mettre à jour automatiquement.
+Source : @claudeai · anthropic · produit · no-code
 Follow Le Radar iA on Telegram ↗
 A selection from the daily watch. Follow the source links for context.
 02 / AI news in audio
