@@ -16,10 +16,18 @@ label{display:block;position:absolute;top:45%;width:100%;cursor:pointer;padding:
 @media(prefers-reduced-motion:reduce){section{transition:none}}
 @media(orientation:landscape) and (max-height:550px){section,.book{flex-direction:row;align-items:center;justify-content:center}figure{width:50%}.book p,.book small{position:static;font-size:23px}.book small{display:none}p{font-size:18px;margin:2%}small{display:none}}
 </style>
-<main><label>Ouvrir mon album<input type=file></label><footer hidden style="display:none"><button aria-label="Retour">←</button><span aria-live="polite"></span><button aria-label="Suite">→</button></footer></main>
+<main><label>Ouvrir mon album ♫<input type=file></label><footer hidden style="display:none"><button aria-label="Retour">←</button><span aria-live="polite"></span><button aria-label="Suite">→</button></footer></main>
 <script>
 const m=document.querySelector('main'),nav=m.querySelector('footer'),[prev,msg,next]=nav.children;
-function start({photos,slides}){
+function start({photos,slides,audio}){
+if(audio && audio.startsWith('data:audio/mp4;base64,')){
+ const music=new Audio(audio),b=document.createElement('button');
+ music.loop=true;music.preload='auto';
+ b.style.cssText='position:absolute;z-index:5;right:5%;top:max(12px,env(safe-area-inset-top));width:auto;background:#1119;border-radius:26px;padding:0 16px;height:42px;font:14px system-ui';
+ function sync(){b.textContent=music.paused?'♫  Écouter':'Ⅱ  Pause';b.setAttribute('aria-label',music.paused?'Écouter la musique':'Suspendre la musique')}
+ b.onclick=()=>{if(music.paused)music.play().catch(()=>{b.textContent='Réessayer ♫'});else music.pause()};
+ music.onplay=music.onpause=sync;sync();m.append(b);
+}
 m.querySelector('label').remove();nav.style.display='flex';nav.hidden=false;
 let i=0,x,y;
 const cards=slides.map(([ids,line,by],j)=>{
