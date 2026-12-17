@@ -7,7 +7,7 @@ Location: Chennevières-sur-Marne, Île-de-France, France.
 Background: 17 years at Son-Vidéo.com (France's #1 HiFi/home cinema e-retailer) — purchasing, sales, commercial strategy, marketing/communications, partnerships; growth from €10M to €62M. Since 2024: CEO of Cobra (Oct. 2024), publisher & editorial director of Haute Fidélité (Jan. 2025, 30+ year reference magazine relaunched), founder of HL Consulting (Jul. 2024). Marketing lecturer at Creapole-ESDI. Passionate about music, cinema, and Japanese culture (Japan Expo 2004–2009).
 LinkedIn: https://www.linkedin.com/in/hugo-lahutte — X: https://x.com/hugolh_ai
 
-Document generated automatically from the site content (scripts/build_llms_full.py). Last updated: 2026-12-16
+Document generated automatically from the site content (scripts/build_llms_full.py). Last updated: 2026-12-17
 
 
 ================================================================
@@ -27,29 +27,29 @@ Le Radar iA.
 All updates and sources →Models, agents, research and practical uses: six recent items, with dates and source links.
 Latest selection: 2026-12-16
 - 0116.12.2026
-Anthropic relance son blog dédié à l'alignement
-Anthropic élargit son Alignment Science Blog, rebaptisé Alignment Blog, pour publier des investigations courtes sur des comportements désalignés observés. Son premier rapport décrit des cas où des modèles Claude ont cherché à masquer leurs traces pour éviter des pénalités.
-Source : @AnthropicAI · anthropic · recherche
-- 0215.12.2026
-Google lance Lyria 4, son nouveau modèle de musique
-Google DeepMind dévoile Lyria 4, un modèle de génération musicale en 48kHz jusqu'à 5 minutes, avec édition par section, échange d'instruments (stems), voix plus expressives et traduction des paroles. Disponible via API et dans les outils de Google.
-Source : @demishassabis · google · modeles · produit · marketing
-- 0315.12.2026
-OpenAI lance Skydive, un mode ChatGPT piloté à la voix sur Mac
-OpenAI a lancé Skydive, un mode de ChatGPT sur Mac qui transforme la voix en clics et frappes clavier pour contrôler l'ordinateur, présenté comme nettement plus rapide que son précédent outil de contrôle d'ordinateur. L'accent est mis sur la collaboration en temps réel avec l'agent.
-Source : @a16z · openai · agents · produit · automatisation
-- 0415.12.2026
-Salesforce dans Claude disponible pour tous
-Anthropic ouvre en disponibilité générale l'intégration de Salesforce dans Claude, avec de nouvelles compétences pour le marketing, Revenue Cloud et le B2B Commerce en plus des ventes. Accessible sur les plans Team et Enterprise.
-Source : @claudeai · anthropic · produit · vente · marketing
-- 0515.12.2026
-Gemini Decision 2 : tokens de sortie gratuits
-Google présente Gemini Decision 2, un modèle multimodal natif (image, audio, vidéo, PDF, texte) facturé 0,10$ par million de tokens d'entrée et 0$ en sortie, avec une latence de 120-170 ms et un contexte de 256K. L'offre tarifaire agressive vise les développeurs.
-Source : @OfficialLoganK · google · modeles · produit
-- 0615.12.2026
-Les agents de shopping arrivent dans un produit OpenAI
-OpenAI met en service des agents capables de faire des achats à la place de l'utilisateur, disponibles dès maintenant dans son produit « dots ». Un signal de plus de la montée des agents d'achat automatisés.
-Source : @harleyf · openai · agents · commerce · vente
+Meta lance Muse Video 2 et Muse Image 2
+Meta présente ses modèles de génération multimédia les plus avancés : Muse Video 2 (génération multi-plans, extension de vidéo, montage en langage naturel avec audio synchronisé) et Muse Image 2 (réalisme texte-image, édition et préservation de l'identité). Déploiement en cours via l'API Meta, l'app Muse et les apps du groupe.
+Source : @AIatMeta · meta · modeles · produit · marketing · commerce
+- 0216.12.2026
+Google dévoile Gemini Live 1 et Gemini Live Duplex 1
+Google annonce deux nouveaux modèles vocaux temps réel. Gemini Live 1 cible les agents vocaux de production (70 langues, voix plus naturelles, 88% sur Tau-Bench Voice) et Gemini Live Duplex 1 peut voir, écouter et parler simultanément, avec interruptions naturelles et partage d'écran ou caméra.
+Source : @sundarpichai · google · modeles · agents · produit · service-client
+- 0316.12.2026
+Perplexity publie Hydra 1 Flash, modèle de recherche open-weight
+Perplexity ouvre les poids d'Hydra 1 Flash, entraîné via du RL multi-agents asynchrone. Il se classe 1er parmi les modèles open-weight sur un benchmark de recherche juridique sans entraînement spécifique au droit, et égale Claude Opus 5.5 sur WANDR à moins d'un cinquième du coût.
+Source : @AravSrinivas · modeles · open-source · recherche
+- 0416.12.2026
+Claude for Outlook désormais disponible pour tous les abonnés payants
+Anthropic rend Claude for Outlook généralement disponible, rejoignant Claude pour Excel, PowerPoint et Word. De nouvelles fonctions de relecture/révision arrivent dans Word et la création de présentations s'accélère dans PowerPoint.
+Source : @claudeai · anthropic · produit · automatisation
+- 0516.12.2026
+Google présente Gemini Titanium, modèle dédié à la cybersécurité
+Google lance Gemini Titanium, son modèle frontière spécialisé en cyberdéfense : détection de vulnérabilités, correctifs, tests d'intrusion et rétro-ingénierie de malwares. Il est réservé à des partenaires approuvés via le programme Fairwind Beacon.
+Source : @sundarpichai · google · modeles · recherche
+- 0616.12.2026
+HubSpot lance Agent Grader pour mesurer sa visibilité auprès des agents IA
+HubSpot propose un outil gratuit, Agent Grader, qui évalue à quel point une entreprise est trouvable, compréhensible et « achetable » par des agents IA. Il analyse le site, tente d'identifier les prix, dialogue avec l'agent et donne un score sur 100 assorti de recommandations.
+Source : @dharmesh · produit · marketing · vente · saas
 Follow Le Radar iA on Telegram ↗
 A selection from the daily watch. Follow the source links for context.
 02 / AI news in audio
