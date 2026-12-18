@@ -7,7 +7,7 @@ Localisation : Chennevières-sur-Marne, Île-de-France, France.
 Parcours : 17 ans chez Son-Vidéo.com (n°1 français HiFi/home-cinéma en ligne) — achats, vente, stratégie commerciale, marketing/communication, partenariats ; croissance de 10 à 62 M€. Depuis 2024 : DG de Cobra (oct. 2024), éditeur & directeur de publication de Haute Fidélité (janv. 2025, magazine de référence 30+ ans relancé), fondateur de HL Consulting (juil. 2024). Enseignant marketing à Creapole-ESDI. Passionné de musique, cinéma et culture japonaise (Japan Expo 2004-2009).
 LinkedIn : https://www.linkedin.com/in/hugo-lahutte — X : https://x.com/hugolh_ai
 
-Document généré automatiquement depuis le contenu du site (scripts/build_llms_full.py). Dernière mise à jour : 2026-12-17
+Document généré automatiquement depuis le contenu du site (scripts/build_llms_full.py). Dernière mise à jour : 2026-12-18
 
 
 ================================================================
@@ -24,31 +24,31 @@ Une sélection de Hugo Lahutte ↗Un seul abonnement Telegram.Retrouve les trois
 S’abonner sur Telegram ↗01 / La veille quotidienne sur Telegram
 Le Radar iA.
 Toute la veille et ses sources →Modèles, agents, recherche et usages concrets : six nouvelles récentes, avec leurs dates et leurs sources.
-Dernière sélection : 2026-12-16
-- 0116.12.2026
-Meta lance Muse Video 2 et Muse Image 2
-Meta présente ses modèles de génération multimédia les plus avancés : Muse Video 2 (génération multi-plans, extension de vidéo, montage en langage naturel avec audio synchronisé) et Muse Image 2 (réalisme texte-image, édition et préservation de l'identité). Déploiement en cours via l'API Meta, l'app Muse et les apps du groupe.
-Source : @AIatMeta · meta · modeles · produit · marketing · commerce
-- 0216.12.2026
-Google dévoile Gemini Live 1 et Gemini Live Duplex 1
-Google annonce deux nouveaux modèles vocaux temps réel. Gemini Live 1 cible les agents vocaux de production (70 langues, voix plus naturelles, 88% sur Tau-Bench Voice) et Gemini Live Duplex 1 peut voir, écouter et parler simultanément, avec interruptions naturelles et partage d'écran ou caméra.
-Source : @sundarpichai · google · modeles · agents · produit · service-client
-- 0316.12.2026
-Perplexity publie Hydra 1 Flash, modèle de recherche open-weight
-Perplexity ouvre les poids d'Hydra 1 Flash, entraîné via du RL multi-agents asynchrone. Il se classe 1er parmi les modèles open-weight sur un benchmark de recherche juridique sans entraînement spécifique au droit, et égale Claude Opus 5.5 sur WANDR à moins d'un cinquième du coût.
-Source : @AravSrinivas · modeles · open-source · recherche
-- 0416.12.2026
-Claude for Outlook désormais disponible pour tous les abonnés payants
-Anthropic rend Claude for Outlook généralement disponible, rejoignant Claude pour Excel, PowerPoint et Word. De nouvelles fonctions de relecture/révision arrivent dans Word et la création de présentations s'accélère dans PowerPoint.
-Source : @claudeai · anthropic · produit · automatisation
-- 0516.12.2026
-Google présente Gemini Titanium, modèle dédié à la cybersécurité
-Google lance Gemini Titanium, son modèle frontière spécialisé en cyberdéfense : détection de vulnérabilités, correctifs, tests d'intrusion et rétro-ingénierie de malwares. Il est réservé à des partenaires approuvés via le programme Fairwind Beacon.
-Source : @sundarpichai · google · modeles · recherche
-- 0616.12.2026
-HubSpot lance Agent Grader pour mesurer sa visibilité auprès des agents IA
-HubSpot propose un outil gratuit, Agent Grader, qui évalue à quel point une entreprise est trouvable, compréhensible et « achetable » par des agents IA. Il analyse le site, tente d'identifier les prix, dialogue avec l'agent et donne un score sur 100 assorti de recommandations.
-Source : @dharmesh · produit · marketing · vente · saas
+Dernière sélection : 2026-12-17
+- 0117.12.2026
+Mistral lance ses modèles ouverts Mistral 5 Nano et Flash
+Mistral publie deux nouveaux modèles open-weights, baptisés NemoChonk Nano (95B/7B actifs) et Flash (422B/24B actifs), développés avec NVIDIA. Mistral les présente comme les meilleurs modèles ouverts dans leur catégorie de taille, avec un très bon rapport intelligence/coût.
+Source : @MistralAI · mistral · open-source · modeles
+- 0217.12.2026
+Meta sort Muse Video 2 pour la vidéo générative
+Meta lance Muse Video 2, un modèle texte-vers-vidéo réputé très réaliste, notamment pour les formats publicitaires de type UGC. Plusieurs observateurs soulignent son intégration prévue dans les outils publicitaires de Meta, utile pour produire des pubs à faible coût.
+Source : @venturetwins · meta · modeles · produit · marketing · pub
+- 0317.12.2026
+Meta ouvre Muse Realtime Voice aux développeurs
+Meta rend disponible via son API son système voix-à-voix Muse Realtime Voice, qui combine une voix conversationnelle et un backend de raisonnement capable de déléguer des tâches à des agents. Meta met en avant de bonnes performances sur les tâches vocales agentiques à coût réduit.
+Source : @AIatMeta · meta · produit · agents · service-client
+- 0417.12.2026
+Thinky Machines dévoile Inkling Interaction
+La start-up de Mira Murati et Soumith Chintala lance Inkling Interaction, un modèle d'interaction qui perçoit son environnement en continu, communique avec parcimonie et agit quand c'est nécessaire. Disponible aux États-Unis.
+Source : @thinkymachines · modeles · produit · agents
+- 0517.12.2026
+Perplexity devient un agent de codage
+Perplexity lance Perplexity for Engineering, un agent de codage fonctionnant sur les environnements locaux, les machines distantes et le cloud, orchestrant plusieurs modèles depuis un même espace de travail. L'entreprise affirme que 80% de ses PR internes passent désormais par cet outil.
+Source : @perplexity_ai · produit · agents
+- 0617.12.2026
+Anthropic lance Claude Conjectures et 100 M$ de bourses
+Anthropic publie les premières centaines de « Claude Conjectures », des hypothèses de recherche en biologie moléculaire générées avec l'aide de Claude, parmi des dizaines de milliers de pistes. L'entreprise propose jusqu'à 100 millions de dollars en bourses et crédits pour que des scientifiques les testent.
+Source : @AnthropicAI · anthropic · recherche
 Rejoindre Le Radar iA sur Telegram ↗
 Une sélection issue de la veille quotidienne. Remonte aux sources pour approfondir.
 02 / L’actualité IA à écouter
