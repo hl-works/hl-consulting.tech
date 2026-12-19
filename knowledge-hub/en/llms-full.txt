@@ -7,7 +7,7 @@ Location: Chennevières-sur-Marne, Île-de-France, France.
 Background: 17 years at Son-Vidéo.com (France's #1 HiFi/home cinema e-retailer) — purchasing, sales, commercial strategy, marketing/communications, partnerships; growth from €10M to €62M. Since 2024: CEO of Cobra (Oct. 2024), publisher & editorial director of Haute Fidélité (Jan. 2025, 30+ year reference magazine relaunched), founder of HL Consulting (Jul. 2024). Marketing lecturer at Creapole-ESDI. Passionate about music, cinema, and Japanese culture (Japan Expo 2004–2009).
 LinkedIn: https://www.linkedin.com/in/hugo-lahutte — X: https://x.com/hugolh_ai
 
-Document generated automatically from the site content (scripts/build_llms_full.py). Last updated: 2026-12-18
+Document generated automatically from the site content (scripts/build_llms_full.py). Last updated: 2026-12-19
 
 
 ================================================================
@@ -25,31 +25,31 @@ Selected by Hugo Lahutte ↗One Telegram subscription.Follow all three formats t
 Join on Telegram ↗01 / Daily news on Telegram
 Le Radar iA.
 All updates and sources →Models, agents, research and practical uses: six recent items, with dates and source links.
-Latest selection: 2026-12-17
-- 0117.12.2026
-Mistral lance ses modèles ouverts Mistral 5 Nano et Flash
-Mistral publie deux nouveaux modèles open-weights, baptisés NemoChonk Nano (95B/7B actifs) et Flash (422B/24B actifs), développés avec NVIDIA. Mistral les présente comme les meilleurs modèles ouverts dans leur catégorie de taille, avec un très bon rapport intelligence/coût.
-Source : @MistralAI · mistral · open-source · modeles
-- 0217.12.2026
-Meta sort Muse Video 2 pour la vidéo générative
-Meta lance Muse Video 2, un modèle texte-vers-vidéo réputé très réaliste, notamment pour les formats publicitaires de type UGC. Plusieurs observateurs soulignent son intégration prévue dans les outils publicitaires de Meta, utile pour produire des pubs à faible coût.
-Source : @venturetwins · meta · modeles · produit · marketing · pub
-- 0317.12.2026
-Meta ouvre Muse Realtime Voice aux développeurs
-Meta rend disponible via son API son système voix-à-voix Muse Realtime Voice, qui combine une voix conversationnelle et un backend de raisonnement capable de déléguer des tâches à des agents. Meta met en avant de bonnes performances sur les tâches vocales agentiques à coût réduit.
-Source : @AIatMeta · meta · produit · agents · service-client
-- 0417.12.2026
-Thinky Machines dévoile Inkling Interaction
-La start-up de Mira Murati et Soumith Chintala lance Inkling Interaction, un modèle d'interaction qui perçoit son environnement en continu, communique avec parcimonie et agit quand c'est nécessaire. Disponible aux États-Unis.
-Source : @thinkymachines · modeles · produit · agents
-- 0517.12.2026
-Perplexity devient un agent de codage
-Perplexity lance Perplexity for Engineering, un agent de codage fonctionnant sur les environnements locaux, les machines distantes et le cloud, orchestrant plusieurs modèles depuis un même espace de travail. L'entreprise affirme que 80% de ses PR internes passent désormais par cet outil.
-Source : @perplexity_ai · produit · agents
-- 0617.12.2026
-Anthropic lance Claude Conjectures et 100 M$ de bourses
-Anthropic publie les premières centaines de « Claude Conjectures », des hypothèses de recherche en biologie moléculaire générées avec l'aide de Claude, parmi des dizaines de milliers de pistes. L'entreprise propose jusqu'à 100 millions de dollars en bourses et crédits pour que des scientifiques les testent.
-Source : @AnthropicAI · anthropic · recherche
+Latest selection: 2026-12-19
+- 0119.12.2026
+Concurrence sur la vidéo IA : Seedance 2.6 vs Muse Video 2
+La génération vidéo par IA s'intensifie : Seedance 2.6 et Muse Video 2 de Meta sont comparés en reference-to-video. Muse se montre nettement plus rapide (moins d'une minute contre 3,5) et bien moins cher (0,60 $ contre 7,34 $) sur un même test.
+Source : @venturetwins · meta · modeles · produit · marketing
+- 0218.12.2026
+Google lance Gemini Helium
+Google déploie Gemini Helium, un modèle axé rapidité et efficacité pour les tâches à fort volume, les sous-agents parallèles et le codage. Au même prix que Gemini Hydrogen, il offrirait plus d'intelligence, une latence réduite et des réponses jusqu'à 2x plus rapides en codage. Disponible via l'API, AI Studio, l'app Gemini et Antigravity.
+Source : @sundarpichai · google · modeles · produit · agents
+- 0318.12.2026
+Meta publie Muse Glimmer 1.5 en open-weights
+Meta sort Muse Glimmer 1.5, un modèle 30B à poids ouverts sous licence Apache 2.0, orienté codage et agents. Il peut tourner localement sur un Mac compatible ou un PC avec un seul GPU grand public, avec des performances jusque-là réservées à des modèles bien plus gros.
+Source : @AIatMeta · meta · modeles · open-source
+- 0418.12.2026
+OpenAI dévoile GPT-Live-1.2
+OpenAI présente un modèle vocal capable d'écouter, parler et voir en même temps : vidéo en direct, partage d'écran, meilleur raisonnement et 15 nouvelles voix dans ChatGPT, avec des accents plus naturels.
+Source : @OpenAI · openai · modeles · produit
+- 0518.12.2026
+Perplexity lance 12 agents d'ingénierie
+Perplexity propose 12 "Teammates" d'ingénierie, des agents spécialisés tournant dans un sandbox cloud connecté à GitHub, Linear, Datadog ou Sentry. Ils peuvent relire des PR, corriger des builds, trier les alertes de production ou surveiller les coûts cloud en tâche de fond.
+Source : @AravSrinivas · produit · agents · automatisation
+- 0618.12.2026
+Mistral présente Mistral 5
+Mistral a introduit sa nouvelle génération de modèles baptisée Mistral 5, surnommée en interne "NemoChonks", et met en avant les premiers retours de sa communauté.
+Source : @MistralAI · mistral · modeles
 Follow Le Radar iA on Telegram ↗
 A selection from the daily watch. Follow the source links for context.
 02 / AI news in audio
