@@ -1,0 +1,741 @@
+{
+  "id": "2026-W51",
+  "status": "approved",
+  "title": "Plus vite, mais toujours sous ton contrôle",
+  "period_start": "2026-12-14",
+  "period_end": "2026-12-20",
+  "publication_date": "2026-12-20",
+  "wardrobe_month": 12,
+  "format": "webtoon",
+  "reader_variant": "story",
+  "approval": {
+    "editorial": true,
+    "art": true,
+    "publish": true,
+    "by": "Hugo",
+    "reference": "Autorisation permanente de Hugo du 17 novembre 2026 : « ça part tout seul le dimanche ». Numéro fabriqué et publié automatiquement (sélection, sources primaires vérifiées par recherche web, scénario Claude, dessins GPT Image selon la direction validée), sans relecture préalable."
+  },
+  "cast_ids": [
+    "hugo",
+    "iastro"
+  ],
+  "reader_description": "Quatre nouvelles pour la fin d'année : un modèle Google qui parle moins pour aller plus vite, un studio vidéo chez Meta, une voix qui pilote le Mac chez OpenAI, et des petits widgets sur mesure signés Claude.",
+  "correction_note": "Numéro fabriqué automatiquement le 20/12/2026 ; sélection arrêtée à 08 h 22, heure de Paris.",
+  "downloads": {},
+  "news": [
+    {
+      "id": "helium",
+      "brand_id": "google",
+      "model_label": "Gemini Helium · modèle rapide",
+      "title": "Moins bavard, plus rapide",
+      "fact": "Le 18 décembre 2026, Google annonce Gemini Helium, un modèle conçu pour les tâches à fort volume et les sous-agents parallèles ; Google indique qu'il atteint le même score d'intelligence maximal que Gemini Hydrogen à son réglage par défaut tout en utilisant plus de 40 % de tokens de sortie en moins, et se déploie dans l'app Gemini, AI Mode, Workspace et les outils développeurs.",
+      "intro": {
+        "title": "Moins bavard, plus rapide",
+        "summary": "Google lance Gemini Helium, un modèle qui vise les mêmes réponses que Gemini Hydrogen en « réfléchissant tout haut » moins longtemps. Résultat annoncé : des réponses plus rapides et, pour les développeurs payant au token, des coûts réduits. Les chiffres cités viennent de Google."
+      },
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "publisher": "Google",
+          "title": "Introducing Gemini Helium",
+          "published_at": "2026-12-18",
+          "consulted_at": "2026-12-20"
+        },
+        {
+          "url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html",
+          "publisher": "Google Workspace Updates",
+          "title": "Introducing Gemini Helium in Google Workspace",
+          "published_at": "2026-12-18",
+          "consulted_at": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "muse",
+      "brand_id": "meta",
+      "model_label": "Muse Video 2 · Muse Image 2",
+      "title": "Un petit studio dans l'atelier",
+      "fact": "Le 16 décembre 2026, Meta présente Muse Video 2 et Muse Image 2, décrits comme ses modèles média les plus avancés : Muse Video 2 génère des clips de 4 à 30 secondes en 720p avec audio synchronisé, fait de la génération multi-plans, de l'extension de vidéo et du montage en langage naturel, tandis que Muse Image 2 améliore le réalisme texte-image, l'édition d'image et la préservation de l'identité ; déploiement dans l'app Muse, l'API Meta et les apps du groupe.",
+      "intro": {
+        "title": "Un petit studio dans l'atelier",
+        "summary": "Meta sort Muse Video 2 et Muse Image 2. On peut partir d'une idée, créer une image, lui donner du mouvement et du son, puis prolonger l'histoire scène par scène. Les vidéos font de 4 à 30 secondes en 720p."
+      },
+      "sources": [
+        {
+          "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+          "publisher": "Meta",
+          "title": "Introducing Muse Video 2 and Muse Image 2",
+          "published_at": "2026-12-16",
+          "consulted_at": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "skydive",
+      "brand_id": "openai",
+      "model_label": "Skydive · ChatGPT sur Mac",
+      "title": "Pilote à la voix, mains libres",
+      "fact": "Le 14 décembre 2026, OpenAI présente Skydive, une fonction de l'app ChatGPT pour macOS qui permet de piloter son ordinateur à la voix ou au texte : Skydive voit l'écran, clique, tape et navigue entre les apps en temps réel, et OpenAI affirme qu'elle fonctionne plus de 10× plus vite que les capacités « computer use » existantes de ChatGPT ; le déploiement débute pour les utilisateurs ChatGPT Pro hors EEE, Royaume-Uni et Suisse, et pour les utilisateurs Business Premium dans le monde.",
+      "intro": {
+        "title": "Pilote à la voix, mains libres",
+        "summary": "OpenAI lance Skydive dans l'app ChatGPT pour Mac. On parle (ou on écrit), et ChatGPT voit l'écran, clique et tape à votre place entre les apps. OpenAI annonce un démarrage réservé à certains abonnés Pro et Business Premium."
+      },
+      "sources": [
+        {
+          "url": "https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315",
+          "publisher": "OpenAI",
+          "title": "Meet Skydive: Use your computer at the speed of thought",
+          "published_at": "2026-12-14",
+          "consulted_at": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "widgets",
+      "brand_id": "anthropic",
+      "model_label": "Claude · widgets d'écran d'accueil",
+      "title": "Un petit outil fait sur mesure",
+      "fact": "Le 14 décembre 2026, Anthropic annonce que Claude peut créer des widgets personnalisés pour l'écran d'accueil sur iPhone, iPad et Android à partir d'une simple description en langage naturel ; la fonction est en bêta sur les offres Pro, Max et Ultra, nécessite iOS/iPadOS 26.4 ou Android 12 et versions ultérieures, et les widgets peuvent se connecter à une app pour se tenir à jour.",
+      "intro": {
+        "title": "Un petit outil fait sur mesure",
+        "summary": "Anthropic permet à Claude de fabriquer des widgets d'écran d'accueil : on décrit ce qu'on veut voir, Claude le construit. En bêta sur iPhone, iPad et Android pour les abonnés Pro, Max et Ultra, avec des versions récentes d'iOS ou Android."
+      },
+      "sources": [
+        {
+          "url": "https://claude.com/changelog/home-screen-widgets-from-claude",
+          "publisher": "Anthropic",
+          "title": "Ask Claude for a Home Screen widget",
+          "published_at": "2026-12-14",
+          "consulted_at": "2026-12-20"
+        }
+      ]
+    }
+  ],
+  "panels": [
+    {
+      "title": "Moins bavard, plus rapide",
+      "image": "art/2026-W51/helium-v1.png",
+      "alt": "Hugo épuisé à côté d'un robot bavard qui déroule un long ruban de papier ; iAstro observe.",
+      "news_ids": [
+        "helium"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Il explique chaque geste avant de bouger…",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Un modèle qui réfléchit tout haut",
+        "text": "Les modèles produisent souvent beaucoup de texte interne avant de répondre. Google annonce Gemini Helium le 18 décembre pour les tâches à fort volume et les sous-agents parallèles."
+      }
+    },
+    {
+      "title": "Moins bavard, plus rapide",
+      "image": "art/2026-W51/helium-v1.png",
+      "alt": "iAstro présente un ballon léger lumineux portant une petite boîte à outils ; Hugo curieux.",
+      "news_ids": [
+        "helium"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Lui, il arrive au même endroit. En parlant moins.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Même résultat, moins de mots",
+        "text": "Google indique qu'à son réglage par défaut, Helium atteint le même score d'intelligence maximal que Gemini Hydrogen en utilisant plus de 40 % de tokens de sortie en moins."
+      }
+    },
+    {
+      "title": "Moins bavard, plus rapide",
+      "image": "art/2026-W51/helium-v1.png",
+      "alt": "Le ballon fait traverser un colis en ligne directe ; Hugo bouche ouverte, iAstro ravi.",
+      "news_ids": [
+        "helium"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Il a déjà traversé la pièce !",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Des réponses plus rapides",
+        "text": "Générer moins de texte en coulisses peut accélérer les réponses. Google dit aussi que ses tests internes de codage sont jusqu'à deux fois plus rapides à son réglage le plus élevé."
+      }
+    },
+    {
+      "title": "Moins bavard, plus rapide",
+      "image": "art/2026-W51/helium-v1.png",
+      "alt": "Une balance avec une petite pile de pièces légère ; iAstro la montre, Hugo réfléchit.",
+      "news_ids": [
+        "helium"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Et quand tu paies au mot, ça pèse moins lourd.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.0,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Un coût potentiellement plus bas",
+        "text": "Pour les développeurs facturés au token, moins de texte en sortie peut réduire la facture. Google rapporte 20 à 30 % de coûts estimés en moins au réglage moyen dans ses tests de codage."
+      }
+    },
+    {
+      "title": "Moins bavard, plus rapide",
+      "image": "art/2026-W51/helium-v1.png",
+      "alt": "Plusieurs petites portes, chacune avec un ballon qui livre en même temps ; le duo au centre.",
+      "news_ids": [
+        "helium"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Et là… tout avance en parallèle ?",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Partout à la fois",
+        "text": "Helium se déploie dans l'app Gemini, dans AI Mode, dans Google Workspace et dans les outils développeurs (API, AI Studio, Antigravity). L'accès dépend des offres et du déploiement progressif."
+      }
+    },
+    {
+      "title": "Moins bavard, plus rapide",
+      "image": "art/2026-W51/helium-v1.png",
+      "alt": "Hugo se détend avec un thé ; le vieux robot boude en déroulant encore son ruban dans le vide.",
+      "news_ids": [
+        "helium"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "L'autre, lui, explique encore à personne.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Ce qui reste à vérifier",
+        "text": "Notre robot bavard est une blague : parler moins ne veut pas dire travailler moins bien. Les chiffres de performance cités proviennent de Google et restent à confirmer selon les usages."
+      }
+    },
+    {
+      "title": "Un petit studio dans l'atelier",
+      "image": "art/2026-W51/muse-v1.png",
+      "alt": "iAstro montre un dessin d'une petite fusée des neiges ; Hugo se penche, curieux.",
+      "news_ids": [
+        "muse"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "C'est juste une image fixe, non ?",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "D'abord une image",
+        "text": "Meta présente Muse Image 2 le 16 décembre, avec un réalisme texte-image amélioré et une meilleure édition d'image. On peut partir d'une simple image générée."
+      }
+    },
+    {
+      "title": "Un petit studio dans l'atelier",
+      "image": "art/2026-W51/muse-v1.png",
+      "alt": "Le dessin devient un petit diorama en mouvement avec neige et notes de musique ; Hugo ravi.",
+      "news_ids": [
+        "muse"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "On lui ajoute le mouvement. Et le son.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Puis le mouvement et le son",
+        "text": "Muse Video 2 génère des clips de 4 à 30 secondes en 720p avec un audio synchronisé, à partir de texte, d'images ou de vidéos."
+      }
+    },
+    {
+      "title": "Un petit studio dans l'atelier",
+      "image": "art/2026-W51/muse-v1.png",
+      "alt": "Le diorama se divise en trois petites scènes reliées : décollage, vol, atterrissage.",
+      "news_ids": [
+        "muse"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Et l'histoire continue scène par scène ?",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Plusieurs plans d'un coup",
+        "text": "Muse Video 2 fait de la génération multi-plans et peut prolonger un clip sans coupure. Une seule demande peut donner une petite histoire en plusieurs scènes."
+      }
+    },
+    {
+      "title": "Un petit studio dans l'atelier",
+      "image": "art/2026-W51/muse-v1.png",
+      "alt": "iAstro modifie la scène d'un geste : la fusée devient violette, un bonhomme de neige gagne un chapeau.",
+      "news_ids": [
+        "muse"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Je retouche juste en lui parlant.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.0,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Un montage en mots",
+        "text": "Muse Video 2 permet un montage vidéo en langage naturel, et Muse Image 2 une édition d'image précise avec préservation de l'identité des personnages."
+      }
+    },
+    {
+      "title": "Un petit studio dans l'atelier",
+      "image": "art/2026-W51/muse-v1.png",
+      "alt": "Le petit film envahit tout l'établi ; iAstro radieux au milieu, Hugo coincé dans un coin.",
+      "news_ids": [
+        "muse"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Mon atelier devient un plateau de tournage.",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Où ça se passe",
+        "text": "Meta déploie Muse Video 2 et Muse Image 2 dans l'app Muse, l'API Meta et dans ses apps. L'accès dépend du déploiement progressif et des régions."
+      }
+    },
+    {
+      "title": "Un petit studio dans l'atelier",
+      "image": "art/2026-W51/muse-v1.png",
+      "alt": "L'établi est un mini plateau de cinéma ; iAstro joue au réalisateur, Hugo mis de côté avec une fausse barbe de neige.",
+      "news_ids": [
+        "muse"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Toi, tu fais de la figuration.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Un outil, pas un cinéaste",
+        "text": "Notre plateau envahissant est une blague : ces outils aident à créer, ils ne remplacent pas l'idée ni le choix de l'auteur. Les capacités annoncées restent à tester selon les besoins."
+      }
+    },
+    {
+      "title": "Pilote à la voix, mains libres",
+      "image": "art/2026-W51/skydive-v1.png",
+      "alt": "Hugo débordé devant un vieux tableau de commandes ; iAstro avec un micro et un petit bonnet d'aviateur.",
+      "news_ids": [
+        "skydive"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Trop de boutons. J'ai deux mains.",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Piloter autrement",
+        "text": "OpenAI présente Skydive le 14 décembre, dans l'app ChatGPT pour macOS. On pilote l'ordinateur à la voix ou au texte au lieu de tout faire soi-même."
+      }
+    },
+    {
+      "title": "Pilote à la voix, mains libres",
+      "image": "art/2026-W51/skydive-v1.png",
+      "alt": "Hugo parle dans le micro ; iAstro actionne aussitôt plusieurs leviers en même temps.",
+      "news_ids": [
+        "skydive"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Dis-le, je m'occupe des manettes.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "La voix devient des gestes",
+        "text": "Skydive voit l'écran, clique, tape et navigue entre les apps en temps réel. On peut aussi basculer entre voix et texte à tout moment."
+      }
+    },
+    {
+      "title": "Pilote à la voix, mains libres",
+      "image": "art/2026-W51/skydive-v1.png",
+      "alt": "La machine s'active très vite et sort un petit objet fini ; Hugo impressionné, iAstro rapide.",
+      "news_ids": [
+        "skydive"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Il a commencé avant que je finisse ma phrase !",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Pensé pour la vitesse",
+        "text": "OpenAI affirme que Skydive fonctionne plus de 10× plus vite que les capacités « computer use » existantes de ChatGPT, et peut commencer à agir pendant qu'on parle encore."
+      }
+    },
+    {
+      "title": "Pilote à la voix, mains libres",
+      "image": "art/2026-W51/skydive-v1.png",
+      "alt": "Hugo garde la main sur un manche rouge pendant qu'iAstro travaille ; un levier d'arrêt est à portée.",
+      "news_ids": [
+        "skydive"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Et tu peux m'arrêter quand tu veux.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.0,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Tu gardes la main",
+        "text": "L'utilisateur regarde, interrompt ou redirige Skydive pendant qu'il travaille. L'agent agit, mais sous la supervision de la personne."
+      }
+    },
+    {
+      "title": "Pilote à la voix, mains libres",
+      "image": "art/2026-W51/skydive-v1.png",
+      "alt": "Une corde de séparation ferme une partie de l'atelier ; iAstro derrière, Hugo montre les zones ouvertes.",
+      "news_ids": [
+        "skydive"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "C'est encore ouvert à tout le monde ?",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Déploiement limité",
+        "text": "Au lancement, Skydive arrive pour les utilisateurs ChatGPT Pro hors EEE, Royaume-Uni et Suisse, et pour Business Premium dans le monde. OpenAI évoque une version Windows à venir, sans date."
+      }
+    },
+    {
+      "title": "Pilote à la voix, mains libres",
+      "image": "art/2026-W51/skydive-v1.png",
+      "alt": "Hugo bras croisés, silencieux ; la machine attend, immobile ; iAstro tapote le micro.",
+      "news_ids": [
+        "skydive"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Je vais vite. Mais il faut quand même parler.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Il faut toujours décider",
+        "text": "Notre machine à l'arrêt est une blague : Skydive exécute, mais c'est vous qui dites quoi faire. Les gains de vitesse cités proviennent d'OpenAI."
+      }
+    },
+    {
+      "title": "Un petit outil fait sur mesure",
+      "image": "art/2026-W51/widgets-v1.png",
+      "alt": "Hugo désigne une plaque vide près de la porte ; iAstro tient une petite tuile vierge.",
+      "news_ids": [
+        "widgets"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "J'aimerais un petit tableau qui me liste mes tâches.",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "On décrit ce qu'on veut",
+        "text": "Anthropic annonce le 14 décembre que Claude peut fabriquer des widgets d'écran d'accueil à partir d'une simple description en langage naturel."
+      }
+    },
+    {
+      "title": "Un petit outil fait sur mesure",
+      "image": "art/2026-W51/widgets-v1.png",
+      "alt": "iAstro transforme la tuile en un petit panneau à encoches avec une poignée pour faire défiler ; Hugo surpris.",
+      "news_ids": [
+        "widgets"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Je te le construis tout de suite.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Claude le construit",
+        "text": "On demande le widget dans une conversation et Claude le crée. On peut ensuite l'ajouter à l'écran d'accueil du téléphone."
+      }
+    },
+    {
+      "title": "Un petit outil fait sur mesure",
+      "image": "art/2026-W51/widgets-v1.png",
+      "alt": "Un petit tuyau relie le panneau à un placard ; des cartes s'y mettent à jour ; Hugo ravi.",
+      "news_ids": [
+        "widgets"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Il se remplit tout seul depuis mon placard ?",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Il peut se tenir à jour",
+        "text": "Un widget peut se connecter à une app et se mettre à jour automatiquement. Anthropic indique un rafraîchissement régulier en arrière-plan."
+      }
+    },
+    {
+      "title": "Un petit outil fait sur mesure",
+      "image": "art/2026-W51/widgets-v1.png",
+      "alt": "Une version plus riche avec liste défilante et fente pour ajouter des notes ; le duo l'essaie.",
+      "news_ids": [
+        "widgets"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Sur certaines portes, tu peux même écrire dedans.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.0,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Plus riche sur Android",
+        "text": "Sur Android, les widgets peuvent proposer des listes défilantes et accepter du texte saisi, par exemple pour trier une liste. Les possibilités varient selon la plateforme."
+      }
+    },
+    {
+      "title": "Un petit outil fait sur mesure",
+      "image": "art/2026-W51/widgets-v1.png",
+      "alt": "Le panneau ne tient pas sur une vieille porte fissurée mais s'emboîte sur une porte toute neuve.",
+      "news_ids": [
+        "widgets"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Hugo",
+          "text": "Il ne tient pas sur ma vieille porte ?",
+          "side": "left"
+        }
+      ],
+      "crop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Des conditions pour l'installer",
+        "text": "La fonction est en bêta sur les offres Pro, Max et Ultra, et demande iOS/iPadOS 26.4 ou Android 12 (et versions plus récentes). Tous les appareils ne sont donc pas éligibles."
+      }
+    },
+    {
+      "title": "Un petit outil fait sur mesure",
+      "image": "art/2026-W51/widgets-v1.png",
+      "alt": "Le panneau parfait est posé sur la porte neuve mais Hugo est déjà parti balayer la neige ; iAstro sourit.",
+      "news_ids": [
+        "widgets"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Iastro",
+          "text": "Parfait. Reste à le regarder, maintenant.",
+          "side": "right"
+        }
+      ],
+      "crop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "w": 0.3333333333333333,
+        "h": 0.5
+      },
+      "layout": "standard",
+      "explanation": {
+        "title": "Un outil, pas une habitude",
+        "text": "Notre chute est une blague : un widget bien fait ne sert que si on s'en sert. Il place l'info sous les yeux, mais l'usage dépend de chacun."
+      }
+    }
+  ],
+  "cover": "art/2026-W51/cover-v1.png"
+}
