@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "date": "2026-12-31",
+      "full": {
+        "src": "/assets/podcast/archive/2026-12-31/full.mp3",
+        "seconds": 375,
+        "bytes": 7692290,
+        "sha256": "360223ec3309bef902dfb9c130fbd1e1aa170e566491b7bf420a471bb9df57b4",
+        "image": "/assets/podcast/archive/2026-12-31/full-cover-v2.jpg",
+        "image_sha256": "595f438489f4ce9fc122430eab8b2d1be2b96dab7f809ab58258fb10ccc2add8"
+      }
+    },
+    {
       "date": "2026-12-15",
       "full": {
         "src": "/assets/podcast/archive/2026-12-15/full.mp3",
