@@ -1,17 +1,17 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "short": {
     "src": "/assets/podcast/short.mp3",
-    "seconds": 113,
-    "image": "/assets/podcast/archive/2027-01-01/short-cover-v2.jpg",
+    "seconds": 126,
+    "image": "/assets/podcast/archive/2027-01-02/short-cover-v2.jpg",
     "image_sha256": "1520cd8dc4b61961252fae7f41cb4618a4426d6f2b37c9dadde04d11a66ade1f"
   },
   "full": {
     "src": "/assets/podcast/full.mp3",
-    "seconds": 469,
-    "image": "/assets/podcast/archive/2027-01-01/full-cover-v2.jpg",
+    "seconds": 383,
+    "image": "/assets/podcast/archive/2027-01-02/full-cover-v2.jpg",
     "image_sha256": "3b2659a4a9d89102a5f712eac879e025f2cb61bcb18421bc06d9c0c1d8ba7bd5"
   },
-  "version": "54fc9f8954e5856f",
+  "version": "4abae911630e3cc6",
   "artwork_status": "ready"
 }
